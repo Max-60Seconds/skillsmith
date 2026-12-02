@@ -51,7 +51,7 @@ and unzip it.
 Then run `/skillsmith:setup`.
 
 **Install script (Claude Code, by hand).** Clones the kit to `~/.claude/skillsmith` and links the
-`setup` and `new-skill` skills. Read [install.sh](../install.sh) first; it's about 20 lines.
+five helper skills. Read [install.sh](../install.sh) first; it's about 20 lines.
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/Max-60Seconds/skillsmith/main/install.sh | bash
@@ -62,15 +62,18 @@ curl -fsSL https://raw.githubusercontent.com/Max-60Seconds/skillsmith/main/insta
 The [`setup`](../skills/setup/SKILL.md) skill is a five-minute interview:
 
 1. **Which AI you use.** This decides where files go (see [any-ai.md](any-ai.md)).
-2. **Your role.** Founder, sales, marketing, developer or operations. Each has a
-   [profile](../profiles) listing typical repeat jobs and the tools they need.
+2. **Your role.** One of ten: founder, sales, marketing, developer, operations, recruiter,
+   consultant, teacher, designer or support. Each has a [profile](../profiles) listing typical
+   repeat jobs and the tools they need.
 3. **Your repeat jobs.** The work you wish took less time.
 4. **How you like answers.** Short or detailed, British or American spelling.
-5. **Hard lines.** What it must never do without asking: send, spend, delete, post.
-6. **Your tools.** It checks which connectors or apps it can actually reach (Gmail, Calendar, Slack,
+5. **Your prefix** (optional), for your own toolkit.
+6. **Hard lines.** What it must never do without asking: your role's usual ones, plus send, spend,
+   delete and post.
+7. **Your tools.** It checks which connectors or apps it can actually reach (Gmail, Calendar, Slack,
    a CRM…), tells you what's missing and what each would unlock.
-7. **A plan.** It shows the rules and skills it will set up and waits for your yes.
-8. **Writes or hands over.** AI that can edit files writes them, showing each one first. Chat apps
+8. **A plan.** It shows the rules and skills it will set up and waits for your yes.
+9. **Writes or hands over.** AI that can edit files writes them, showing each one first. Chat apps
    get paste-ready blocks, each labelled with where it goes.
 
 Run it again any time; it only asks what has changed.
@@ -86,13 +89,15 @@ skillsmith/
 ├── docs/
 │   ├── GUIDE.md          ← this file
 │   ├── any-ai.md         ← where files go in each AI tool
+│   ├── your-toolkit.md   ← your own prefix:skill-name toolkit
 │   ├── skill-checklist.md← 10 checks every skill passes
 │   └── faq.md            ← glossary and FAQ
-├── skills/               ← helper skills + starter skills (below)
+├── skills/               ← helper and starter skills, each with evals/ (below)
 ├── rules/                ← core habits + your personal rules
 ├── profiles/             ← jobs and tools for 10 roles
 ├── examples/             ← a finished setup, and a good vs bad skill
-├── scripts/              ← check.sh (validate) and export.sh (convert)
+├── scripts/              ← check.sh, evals.py, export.sh, new-toolkit.sh
+├── install.sh            ← Claude Code install without the plugin
 └── assets/               ← artwork
 ```
 
@@ -137,25 +142,39 @@ Follows: core habits (rules/core.md) · Tools: calendar, gmail, drive
 ## Never        ← hard lines
 ```
 
-Every skill follows the shared habits in [rules/core.md](../rules/core.md): ask up to three
+Every skill follows the core habits in [rules/core.md](../rules/core.md): ask up to three
 clarifying questions instead of guessing, state the plan in one line, back every fact with a source
-(or say "unknown"), and keep answers short to save time and tokens. Because they're shared, each skill
-stays around 25 lines.
+(or say "unknown"), use the skill's output format and run its checks, and keep answers short. Because
+they're shared, each skill stays around 30 lines.
 
-Three things make a skill good:
+Four things make a skill precise:
 
 1. **A description with real trigger phrases.** That's how the AI knows when to use it.
 2. **Your steps, not generic ones.** Walk through the last time you did the job.
-3. **Checks and hard lines.** What "good" means, and what it must never do.
+3. **One output shape.** A short template, so every run looks the same and is easy to check.
+4. **Yes/no checks and hard lines.** What "good" means, and what it must never do.
 
 ## 6. Writing your own skill
 
 Say "make me a skill" and the [`new-skill`](../skills/new-skill/SKILL.md) skill asks five questions:
-the job, the trigger phrases, the steps, the tools, and what good looks like. It writes the skill from
-the [template](../skills/_template/SKILL.md) and shows it to you before saving.
+the job, the trigger phrases, the steps, the tools, and what good looks like. It writes the skill and
+its evals from the [template](../skills/_template/SKILL.md) and shows them to you before saving.
 
-By hand: copy `skills/_template/`, rename the folder, fill in the frontmatter and sections, keep it
-under about 30 lines, and run `./scripts/check.sh`.
+By hand: copy `skills/_template/`, rename the folder, fill in the frontmatter, sections and
+`evals/evals.json`, keep it around 30 lines, and run `./scripts/check.sh`.
+
+### Testing a skill
+
+Each skill's `evals/evals.json` holds three prompts that should start it, two near-misses that
+shouldn't, and an example request with the traits a good answer has.
+
+- `./scripts/check.sh` checks every evals file is complete.
+- `python3 scripts/evals.py --run` asks an AI which skill each prompt belongs to and scores it. It
+  uses the `claude` command if you have it, or `EVAL_CMD` for any other AI.
+- No command line? `python3 scripts/evals.py --prompt` prints the test: paste it into any AI, save
+  its answer as `answer.json`, then run `python3 scripts/evals.py --score answer.json`.
+- For the example requests, run each prompt with the skill and check the answer against its
+  `assertions`, one yes/no at a time.
 
 ## 7. Versions and changelogs
 
@@ -170,8 +189,9 @@ Every skill has a `version` and its own `CHANGELOG.md`, newest first.
 The kit has its own version (`VERSION`, `.claude-plugin/plugin.json`, root `CHANGELOG.md`), bumped at
 least as much as the biggest skill change in a release.
 
-`./scripts/check.sh` checks every skill has a name, description, valid version and a matching
-changelog entry, then rebuilds `skills/VERSIONS.json`. GitHub runs it on every push.
+`./scripts/check.sh` checks every skill against the standards (frontmatter, the five sections,
+yes/no checks, length, a changelog entry for its version, complete evals), then rebuilds
+`skills/VERSIONS.json`. GitHub runs it on every push.
 
 Keep your own skills in a git repo and you get a full history of how your way of working changed.
 
@@ -181,7 +201,7 @@ Keep your own skills in a git repo and you get a full history of how your way of
 |---|---|---|
 | **When** | Always on | Only when the job comes up |
 | **Example** | "Short answers. Ask before sending email." | "How I prep for a sales call" |
-| **Size** | A few lines | About 25 lines |
+| **Size** | Under 1,500 characters in all | About 30 lines each |
 
 If it only matters for one job, it belongs in that job's skill.
 
@@ -203,4 +223,4 @@ New starter skills and role profiles are welcome:
 
 1. Copy `skills/_template/` and follow the standards in [AGENTS.md](../AGENTS.md).
 2. Run `./scripts/check.sh`.
-3. Open a pull request. One job per skill, under about 80 lines.
+3. Open a pull request. One job per skill, around 30 lines, with its evals.

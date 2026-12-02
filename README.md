@@ -32,11 +32,12 @@ until you say yes.
 ## What you get
 
 **Rules your AI always follows.** Built-in habits: it asks before guessing, states its plan in one
-line, backs facts with a source and keeps answers short. Plus your own rules from setup: your tone,
+line, backs facts with a source, sticks to each skill's format and keeps answers short. Plus your own rules from setup: your tone,
 and what it must never do without asking, like sending email or spending money.
 
-**Starter skills, picked for your role.** Each is one job in about 25 lines. It asks what it needs,
-does the work, checks it and hands you a draft.
+**Starter skills, picked for your role.** Each is one job in about 30 lines. It asks what it needs,
+does the work in the same shape every time, checks it and hands you a draft. Every skill comes with
+tests, so you know it starts when it should.
 
 <p align="center"><img src="assets/skills.svg" alt="Eight starter skills: weekly update, meeting prep, inbox triage, candidate screen, client recap, lesson plan, design brief, support reply" width="100%"></p>
 

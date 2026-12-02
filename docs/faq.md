@@ -43,6 +43,10 @@ is kept.
 **How do I make a new skill?**
 Say "make me a skill". It asks five questions and writes it.
 
+**How do I know a skill works?**
+Each skill comes with tests (its `evals` file): things you might say that should start it, and
+a few that shouldn't. See [Testing a skill](GUIDE.md#testing-a-skill).
+
 **How do I use my skills in a different AI?**
 Say "export my skills", or run `./scripts/export.sh`.
 

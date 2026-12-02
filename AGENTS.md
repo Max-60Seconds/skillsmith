@@ -19,20 +19,21 @@ any file outside this folder without showing it first and getting a yes.
 | `skills/<name>/evals/evals.json` | That skill's tests: trigger prompts, near-misses, output traits. |
 | `skills/_template/` | Copy this to start a new skill. |
 | `skills/VERSIONS.json` | Generated list of every skill and its version. Never edit by hand. |
-| `rules/core.md` | Shared habits every skill follows: ask, plan, check sources, save words. |
+| `rules/core.md` | The core habits every skill follows: ask, plan, use real sources, follow the skill, save words. |
 | `rules/personal.template.md` | The person's own always-on rules; setup fills it in. |
 | `examples/good-vs-bad.md` | A weak skill next to a strong one, and why. Read before writing a skill. |
 | `examples/finished-setup/` | What a completed setup looks like. Copy its pattern. |
-| `profiles/<role>.md` | Typical repeat jobs per role, with the skill and connectors each needs. |
+| `profiles/<role>.md` | Typical repeat jobs per role (ten roles), with the skill and tools each needs. |
 | `scripts/new-toolkit.sh` | Creates a person's own versioned toolkit, so skills show as `prefix:skill-name`. |
 | `docs/your-toolkit.md` | How the `prefix:skill-name` toolkit works. |
-| `scripts/export.sh` | Converts skills into each AI tool's format, in `dist/`. |
+| `scripts/export.sh` | Puts skills and rules into each AI tool's format, in `dist/<tool>/`. |
 | `scripts/check.sh` | Validates every skill and its evals, and rebuilds `VERSIONS.json`. |
 | `scripts/evals.py` | Checks evals; `--run` tests that each prompt reaches the right skill. |
 | `docs/skill-checklist.md` | The 10 checks every skill must pass before it's saved. |
 | `docs/GUIDE.md` | The full guide. Read it for detail the README leaves out. |
 | `docs/faq.md` | Glossary and FAQ for beginners. Point people here. |
 | `docs/any-ai.md` | Where skills and rules go in each AI tool. |
+| `install.sh` | Claude Code install without the plugin: clones the kit and links the five helpers. |
 | `CLAUDE.md` | Points Claude at this file. |
 | `VERSION`, `.claude-plugin/` | The kit's version and Claude plugin manifest. Keep them in step. |
 
