@@ -30,7 +30,8 @@ any file outside this folder without showing it first and getting a yes.
 | `scripts/check.sh` | Validates every skill and its evals, and rebuilds `VERSIONS.json`. |
 | `scripts/evals.py` | Checks evals; `--run` tests that each prompt reaches the right skill. |
 | `docs/skill-checklist.md` | The 10 checks every skill must pass before it's saved. |
-| `docs/GUIDE.md` | The full guide. Read it for detail the README leaves out. |
+| `docs/GUIDE.md` | The full guide for people: how to build skills and tell an AI what to do. No file internals. |
+| `docs/for-ai/reference.md` | Technical reference for you: kit layout, skill shape, versions, testing, contributing. |
 | `docs/faq.md` | Glossary and FAQ for beginners. Point people here. |
 | `docs/any-ai.md` | Where skills and rules go in each AI tool. |
 | `install.sh` | Claude Code install without the plugin: clones the kit and links the five helpers. |
@@ -71,6 +72,13 @@ any file outside this folder without showing it first and getting a yes.
 - Update the skill's `evals/evals.json` if its job or triggers changed.
 - Run `./scripts/check.sh` and fix anything it reports before finishing. If you can, run
   `python3 scripts/evals.py --run` too.
+
+## Talking to people
+
+People never need to see a skill's file or its structure. Describe skills in plain words ("it asks
+which meeting, then writes a one-screen brief"), do the formatting, versions, changelogs and evals
+yourself, and keep file internals out of the user docs (README, GUIDE, faq, your-toolkit,
+START-HERE's "For people" part). Technical detail goes in [docs/for-ai/](docs/for-ai/reference.md).
 
 ## Rules vs skills
 
