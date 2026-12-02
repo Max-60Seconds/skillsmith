@@ -1,0 +1,7 @@
+{
+  "name": "skillsmith",
+  "owner": { "name": "Max-60Seconds" },
+  "plugins": [
+    { "name": "skillsmith", "source": "./", "description": "Starter skills and rules with a guided setup." }
+  ]
+}

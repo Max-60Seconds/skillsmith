@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Skillsmith — teach Claude how you work">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B1A2E"/><stop offset="1" stop-color="#2D1E3A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.62" r="0.45">
+      <stop offset="0" stop-color="#FF6B35" stop-opacity="0.55"/><stop offset="1" stop-color="#FF6B35" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ember" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFC857"/><stop offset="1" stop-color="#FF6B35"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5B5470"/><stop offset="1" stop-color="#3A3450"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="400" fill="url(#bg)"/>
+  <rect width="1280" height="400" fill="url(#glow)"/>
+  <g fill="#FFF8EE" opacity="0.06">
+    <circle cx="80" cy="60" r="2"/><circle cx="220" cy="330" r="2"/><circle cx="420" cy="40" r="1.5"/>
+    <circle cx="600" cy="360" r="2"/><circle cx="760" cy="30" r="1.5"/><circle cx="1220" cy="60" r="2"/>
+  </g>
+  <!-- wordmark -->
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="96" y="190" font-size="88" font-weight="800" fill="#FFF8EE" letter-spacing="-2">skill<tspan fill="url(#ember)">smith</tspan></text>
+    <text x="100" y="246" font-size="28" fill="#CFC6E0">Teach Claude how <tspan font-weight="700" fill="#FFF8EE">you</tspan> work.</text>
+    <text x="100" y="300" font-size="18" fill="#8F86A8" letter-spacing="3">SKILLS · RULES · GUIDED SETUP</text>
+  </g>
+  <!-- anvil -->
+  <g transform="translate(860 120)">
+    <path d="M0 110 h260 c-30 0-50 20-60 40 h-60 v40 h50 v24 h-160 v-24 h50 v-40 h-30 c-40 0-50-40-40-40z" fill="url(#steel)"/>
+    <path d="M0 110 h260 v10 h-260z" fill="#7A7290"/>
+    <!-- glowing skill card on anvil -->
+    <g transform="translate(70 34) rotate(-6)">
+      <rect width="130" height="78" rx="10" fill="#FFF8EE"/>
+      <rect x="14" y="14" width="60" height="8" rx="4" fill="#FF6B35"/>
+      <rect x="14" y="32" width="100" height="6" rx="3" fill="#CFC6E0"/>
+      <rect x="14" y="46" width="86" height="6" rx="3" fill="#CFC6E0"/>
+      <rect x="14" y="60" width="64" height="6" rx="3" fill="#CFC6E0"/>
+    </g>
+    <!-- sparks -->
+    <g fill="url(#ember)">
+      <path d="M150 20 l6 16 l16 6 l-16 6 l-6 16 l-6 -16 l-16 -6 l16 -6z"/>
+      <path d="M232 -10 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z"/>
+      <path d="M60 -2 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z"/>
+      <circle cx="200" cy="40" r="3"/><circle cx="110" cy="8" r="2.5"/><circle cx="260" cy="60" r="2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+name: check
+on: [push, pull_request]
+jobs:
+  skills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/check.sh
+      - run: git diff --exit-code skills/VERSIONS.json || (echo "Run ./scripts/check.sh and commit VERSIONS.json" && exit 1)

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Install, answer a few questions, Claude maps your tools, your skills are ready">
+  <defs>
+    <linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC857"/><stop offset="1" stop-color="#FF6B35"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="#FFF8EE"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g stroke="#E4DCEF" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round">
+      <line x1="230" y1="120" x2="370" y2="120"/><line x1="530" y1="120" x2="670" y2="120"/><line x1="830" y1="120" x2="970" y2="120"/>
+    </g>
+    <!-- 1 install -->
+    <g transform="translate(150 120)">
+      <circle r="62" fill="#1B1A2E"/>
+      <path d="M0 -26 v34 M-14 -6 l14 14 l14 -14 M-22 22 h44" stroke="#FFC857" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="104" font-size="22" font-weight="700" fill="#1B1A2E">Install</text>
+      <text y="132" font-size="16" fill="#6B6380">one command</text>
+    </g>
+    <!-- 2 questions -->
+    <g transform="translate(450 120)">
+      <circle r="62" fill="#1B1A2E"/>
+      <path d="M-30 -22 h60 a8 8 0 0 1 8 8 v28 a8 8 0 0 1 -8 8 h-34 l-16 14 v-14 h-10 a8 8 0 0 1 -8 -8 v-28 a8 8 0 0 1 8 -8z" fill="#FFF8EE"/>
+      <circle cx="-14" r="4" fill="#FF6B35"/><circle cx="0" r="4" fill="#FF6B35"/><circle cx="14" r="4" fill="#FF6B35"/>
+      <text y="104" font-size="22" font-weight="700" fill="#1B1A2E">Chat for 5 minutes</text>
+      <text y="132" font-size="16" fill="#6B6380">your role, your weekly jobs</text>
+    </g>
+    <!-- 3 map tools -->
+    <g transform="translate(750 120)">
+      <circle r="62" fill="#1B1A2E"/>
+      <g fill="#FFF8EE"><rect x="-32" y="-30" width="24" height="24" rx="6"/><rect x="8" y="-30" width="24" height="24" rx="6"/><rect x="-32" y="6" width="24" height="24" rx="6"/></g>
+      <rect x="8" y="6" width="24" height="24" rx="6" fill="url(#e)"/>
+      <text y="104" font-size="22" font-weight="700" fill="#1B1A2E">Claude maps your tools</text>
+      <text y="132" font-size="16" fill="#6B6380">Gmail, Calendar, Slack, CRM…</text>
+    </g>
+    <!-- 4 ready -->
+    <g transform="translate(1050 120)">
+      <circle r="62" fill="url(#e)"/>
+      <path d="M-22 2 l14 14 l30 -32" stroke="#1B1A2E" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="104" font-size="22" font-weight="700" fill="#1B1A2E">Skills ready</text>
+      <text y="132" font-size="16" fill="#6B6380">plain files you own</text>
+    </g>
+  </g>
+</svg>
