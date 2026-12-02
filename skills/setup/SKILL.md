@@ -2,7 +2,7 @@
 name: setup
 description: "Guided first-run setup for Skillsmith, for any AI assistant: a five-minute interview about your role, weekly work and tools, then your rules and the starter skills that fit. Use when: 'set me up', 'run setup', 'configure skillsmith', 'personalise my skills', 're-run setup', 'what skills should I have'."
 metadata:
-  version: "1.4.0"
+  version: "1.4.1"
   updated: "2026-12-02"
   owner: "you"
 ---
@@ -32,7 +32,7 @@ Ask in this order. Skip anything you already know or that `skillsmith.json` hold
 3. Show the plan (Output 1). Wait for a yes.
 4. Fill `rules/personal.template.md`. Copy each skill, set its `Tools:` line and `owner`, keep its
    version, and run it through `docs/skill-checklist.md`.
-5. Save, following their row in `docs/any-ai.md`. Can edit files: show each file as you write it,
+5. Save, following their row in `docs/any-ai.md`. Can edit files: say what each file is and where it goes (show its text only if asked),
    add to existing files and ask before replacing anything. With a prefix: run
    `scripts/new-toolkit.sh <prefix>`, save the skills in its `skills/` and a copy of the personal
    rules as `rules/personal.md`. Chat app: paste-ready blocks (Output 2), rules under 1,500
@@ -54,6 +54,6 @@ Ask in this order. Skip anything you already know or that `skillsmith.json` hold
 - [ ] Every file or block says exactly where it goes.
 
 ## Never
-- Write, overwrite or delete a file without showing it and getting a yes.
+- Write, overwrite or delete a file without saying what it is and getting a yes.
 - Ask for, paste or store passwords, keys or tokens, or connect a tool for them.
 - Save anything if they stop halfway. Say so instead.

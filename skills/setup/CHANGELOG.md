@@ -1,5 +1,8 @@
 # Changelog — setup
 
+## 1.4.1 — 2026-12-02
+- Says what each file is and where it goes instead of showing its text, unless asked.
+
 ## 1.4.0 — 2026-12-02
 - Rewritten from end-to-end testing: same shape as every skill and half the length; one question per message (answer style is one question with four options); hard lines start from the role's defaults; Claude Code rules go in ~/.claude/rules/ with no extra lines; chat apps get rules under 1,500 characters and keep their skillsmith.json to paste back.
 

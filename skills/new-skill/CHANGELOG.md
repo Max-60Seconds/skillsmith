@@ -1,5 +1,8 @@
 # Changelog — new-skill
 
+## 1.3.1 — 2026-12-02
+- Describes the new skill in plain words instead of showing the file; shows the file only if asked.
+
 ## 1.3.0 — 2026-12-02
 - Writes `evals/evals.json` for the new skill.
 - Same shape as every skill; the changelog line it writes now matches what check.sh expects.
