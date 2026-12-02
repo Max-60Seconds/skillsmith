@@ -3,6 +3,13 @@
 The kit's version lives in `VERSION` and `.claude-plugin/plugin.json`. Each skill also has its own
 version and `CHANGELOG.md`. Bump the kit at least as much as the biggest skill change in a release.
 
+## 1.3.0 — 2026-12-02
+- Your own toolkit: `scripts/new-toolkit.sh <prefix>` creates a versioned toolkit so skills show
+  up as `prefix:skill-name`; setup offers it; `docs/your-toolkit.md` explains it.
+- `export.sh` takes `PREFIX=` to keep names grouped in other AIs.
+- README: a fuller "What you get".
+- Fix: `check.sh` works on a toolkit with no skills yet.
+
 ## 1.2.0 — 2026-12-02
 - `START-HERE.md`: a step-by-step setup script any AI can follow.
 - `examples/finished-setup/` and `examples/good-vs-bad.md` for AI to copy.

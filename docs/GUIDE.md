@@ -97,6 +97,8 @@ skillsmith/
 └── assets/               ← artwork
 ```
 
+**Your own toolkit:** see [your-toolkit.md](your-toolkit.md) for `prefix:skill-name` naming.
+
 **Helper skills:** `setup`, `new-skill`, `health-check` ("check my skills"), `update-kit`
 ("update my kit"), `export` ("export my skills").
 
