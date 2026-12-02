@@ -14,6 +14,11 @@ The `setup` skill asks which AI you use and does this for you; this page is the 
 | **GitHub Copilot** | `.github/copilot-instructions.md` in your repo | `.github/instructions/<name>.instructions.md` | Opening the folder in Copilot Chat |
 | **Anything else** | Wherever it keeps "custom instructions" or a system prompt | Paste the skill in when you need it | Uploading the zip or pasting `skills/setup/SKILL.md` |
 
+## Moving tools?
+
+Run `./scripts/export.sh` (or say "export my skills") to convert every skill into the right
+format for each tool, in `dist/`.
+
 ## Two kinds of AI
 
 - **AI that can edit files** (Claude Code, Codex, Cursor, Copilot): setup writes the files for you,

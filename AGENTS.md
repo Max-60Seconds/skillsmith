@@ -24,6 +24,7 @@ any file outside this folder without showing it first and getting a yes.
 | `examples/finished-setup/` | What a completed setup looks like. Copy its pattern. |
 | `connectors/<tool>.md` | What each tool unlocks, how to connect it in each AI, and the fallback. |
 | `profiles/<role>.md` | Typical repeat jobs per role, with the skill and connectors each needs. |
+| `scripts/export.sh` | Converts skills into each AI tool's format, in `dist/`. |
 | `scripts/check.sh` | Validates every skill and rebuilds `VERSIONS.json`. |
 | `docs/skill-checklist.md` | The 10 checks every skill must pass before it's saved. |
 | `docs/GUIDE.md` | The full guide. Read it for detail the README leaves out. |
