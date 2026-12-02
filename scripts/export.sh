@@ -1,32 +1,63 @@
 #!/usr/bin/env bash
-# Turns skills into the format each AI tool reads. Output goes to dist/<tool>/.
-#   ./scripts/export.sh                 export every skill for every tool
-#   ./scripts/export.sh ~/my-skills     export skills from another folder (each in <name>/SKILL.md)
-#   PREFIX=acme ./scripts/export.sh     name files acme-<skill> for tools without /prefix:skill names
+# Turns your skills and rules into what each AI tool reads. Output goes to dist/<tool>/.
+#   ./scripts/export.sh                  every starter skill, for every tool
+#   ./scripts/export.sh ~/acme-toolkit/skills   your own skills (rules come from ../rules/ next to them)
+#   TOOL=cursor ./scripts/export.sh      one tool only: claude, codex, cursor, copilot or chat
+#   PREFIX=acme ./scripts/export.sh      name skills acme-<skill>, to keep them together
 set -euo pipefail
-cd "$(dirname "$0")/.."
-SRC="${1:-skills}"; OUT=dist; PFX="${PREFIX:+$PREFIX-}"
-rm -rf "$OUT"; mkdir -p "$OUT"/{claude,codex,cursor,copilot,chat}
+KIT="$(cd "$(dirname "$0")/.." && pwd)"; cd "$KIT"
+SRC="${1:-skills}"; OUT="$KIT/dist"; PFX="${PREFIX:+$PREFIX-}"
+TOOLS="${TOOL:-claude codex cursor copilot chat}"
+for t in $TOOLS; do case "$t" in claude|codex|cursor|copilot|chat) ;; *) echo "✗ unknown TOOL '$t'"; exit 1;; esac; done
+[ -d "$SRC" ] || { echo "✗ no skills folder at $SRC"; exit 1; }
+rm -rf "$OUT"; mkdir -p "$OUT"
+
+# Rules: core habits, plus personal rules if they sit next to the skills folder.
+RULES_DIR="$(cd "$SRC/.." && pwd)/rules"; [ -f "$RULES_DIR/core.md" ] || RULES_DIR="$KIT/rules"
+rules () { cat "$RULES_DIR/core.md"
+  for p in personal.md skillsmith-personal.md; do
+    [ -f "$RULES_DIR/$p" ] && { echo; sed '/^<!--/,/-->$/d' "$RULES_DIR/$p"; }; done; return 0; }
 field () { sed -n "s/^$1: *//p" "$2" | head -1 | sed 's/^"//; s/"$//'; }
-body () { awk 'BEGIN{n=0} /^---$/{n++; next} n>=2' "$1"; }
+body () { awk '/^---$/{n++; next} n>=2' "$1" | sed 's/^Follows: core habits ([^)]*)/Follows: core habits/'; }
+
+n=0
 for f in "$SRC"/*/SKILL.md; do
+  [ -e "$f" ] || continue
   dir=$(dirname "$f"); name=$(basename "$dir")
   case "$name" in _template|setup|new-skill|health-check|update-kit|export) continue;; esac
-  desc=$(field description "$f")
-  cp -R "$dir" "$OUT/claude/$name"; cp -R "$dir" "$OUT/codex/$name"
-  { echo '---'; echo "description: \"${desc//\"/\\\"}\""; echo 'alwaysApply: false'; echo '---'; body "$f"; } > "$OUT/cursor/$PFX$name.mdc"
-  { echo '---'; echo 'applyTo: "**"'; echo '---'; body "$f"; } > "$OUT/copilot/$PFX$name.instructions.md"
-  { echo "=== Paste into a ChatGPT Project / custom GPT, a Gemini Gem, or any AI's instructions ==="
-    echo "When I ask for this: $desc"; echo; body "$f"; } > "$OUT/chat/$PFX$name.txt"
+  new="$PFX$name"; desc=$(field description "$f"); n=$((n+1))
+  for t in $TOOLS; do
+    if [ "$t" = chat ]; then
+      mkdir -p "$OUT/chat"
+      { echo "When I ask for this, follow the steps below: $desc"; echo; body "$f"; } > "$OUT/chat/$new.txt"
+    else
+      d="$OUT/$t/skills/$new"; mkdir -p "$d"
+      { awk '/^---$/{n++} n<2' "$f" | sed "s/^name: .*/name: $new/"; echo '---'; body "$f"; } > "$d/SKILL.md"
+      [ -f "$dir/CHANGELOG.md" ] && cp "$dir/CHANGELOG.md" "$d/"
+      [ -d "$dir/references" ] && cp -R "$dir/references" "$d/"
+    fi
+  done
 done
-{ echo "=== Paste into your AI's custom instructions (ChatGPT: Settings → Personalization; Gemini: Saved info) ==="
-  cat rules/core.md; } > "$OUT/chat/_rules.txt"
+
+for t in $TOOLS; do case "$t" in
+  claude)  mkdir -p "$OUT/claude/rules"; cp "$RULES_DIR/core.md" "$OUT/claude/rules/skillsmith-core.md"
+           for p in personal.md skillsmith-personal.md; do
+             [ -f "$RULES_DIR/$p" ] && cp "$RULES_DIR/$p" "$OUT/claude/rules/skillsmith-personal.md"; done; true ;;
+  codex)   rules > "$OUT/codex/AGENTS.md" ;;
+  cursor)  mkdir -p "$OUT/cursor/rules"
+           { printf -- '---\ndescription: "My core habits and rules"\nalwaysApply: true\n---\n\n'; rules; } > "$OUT/cursor/rules/skillsmith.mdc" ;;
+  copilot) rules > "$OUT/copilot/copilot-instructions.md" ;;
+  chat)    mkdir -p "$OUT/chat"; rules | sed '/^$/d' > "$OUT/chat/_rules.txt"
+           c=$(wc -m < "$OUT/chat/_rules.txt" | tr -d ' ')
+           [ "$c" -le 1500 ] || echo "! chat/_rules.txt is $c characters: ChatGPT's free plan allows 1,500 per box" ;;
+esac; done
+
 cat > "$OUT/README.txt" <<'TXT'
-Where each folder goes (see docs/any-ai.md for detail):
-  claude/   → ~/.claude/skills/
-  codex/    → ~/.codex/skills/
-  cursor/   → .cursor/rules/            (in your project)
-  copilot/  → .github/instructions/     (in your repo)
-  chat/     → paste into ChatGPT, Gemini or any chat app (start with _rules.txt)
+Where each part goes (full detail in docs/any-ai.md). Add rules to the end of any file that exists.
+  claude/skills/*   → ~/.claude/skills/        claude/rules/*  → ~/.claude/rules/
+  codex/skills/*    → ~/.agents/skills/        codex/AGENTS.md → end of ~/.codex/AGENTS.md
+  cursor/skills/*   → ~/.cursor/skills/        cursor/rules/*  → .cursor/rules/ in your project
+  copilot/skills/*  → ~/.copilot/skills/       copilot/copilot-instructions.md → .github/ in your repo
+  chat/             → paste into ChatGPT, Gemini or Claude.ai: _rules.txt first, then one per skill
 TXT
-echo "✓ exported $(ls "$OUT/chat" | grep -vc '^_') skills to $OUT/"
+echo "✓ exported $n skills for: $TOOLS → dist/"
