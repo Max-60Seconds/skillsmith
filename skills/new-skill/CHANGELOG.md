@@ -1,5 +1,8 @@
 # Changelog — new-skill
 
+## 1.1.2 — 2026-12-02
+- Reads `examples/good-vs-bad.md` before writing.
+
 ## 1.1.1 — 2026-12-02
 - Runs every skill through `docs/skill-checklist.md` before saving.
 

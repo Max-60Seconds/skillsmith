@@ -1,7 +1,7 @@
 ---
 name: new-skill
 description: "Turns a repeat job into a new personal skill for any AI assistant by interviewing you about how you do it, then writing a versioned skill folder from the template. Use when: 'make a skill', 'new skill', 'turn this into a skill', 'teach my AI how I do X', 'I do this every week'."
-version: 1.1.1
+version: 1.1.2
 updated: 2026-12-02
 owner: you
 ---
@@ -21,6 +21,8 @@ A good skill is one job, done your way, written short. Help the person get there
 5. **Good looks like.** "What makes the result good? What would make you redo it?" These become the checks.
 
 ## Write
+
+If you haven't yet, read `examples/good-vs-bad.md` first.
 
 Start from `skills/_template/` in the Skillsmith folder and fill it in:
 
