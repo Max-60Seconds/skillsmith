@@ -1,18 +1,9 @@
-# My rules — always on
+# My rules
 
-<!-- Written by Skillsmith setup on {{date}}. Edit freely; re-run setup to change answers. -->
+<!-- Written by Skillsmith setup on {{date}}. Edit freely; re-run setup to change answers.
+     Answer style is either "short: the answer first, detail only if I ask" or "detailed: the answer first, then the reasoning" -->
 
-## Who I am
-- Role: {{role}}
-- My repeat jobs: {{jobs}}
-
-## How to answer me
-- {{length}}: lead with the answer, then detail only if I ask.
-- Spelling: {{spelling}}.
-- Plain words. No jargon unless I use it first.
-
-## Always ask me first before you
-{{hard_lines}}
-
-## Habits
-- Also follow the core habits in `skillsmith-core.md` (ask, plan, check sources, save words).
+- I'm a {{role}}. My repeat jobs: {{jobs}}.
+- Answers: {{answer_style}}. {{spelling}} spelling. Plain words, no jargon unless I use it first.
+- Always ask me first before you: {{hard_lines}}.
+- Also follow my core habits (`skillsmith-core.md`).
