@@ -4,6 +4,7 @@
     {"name": "candidate-screen", "version": "1.0.0", "updated": "2026-12-02"},
     {"name": "client-recap", "version": "1.0.0", "updated": "2026-12-02"},
     {"name": "design-brief", "version": "1.0.0", "updated": "2026-12-02"},
+    {"name": "health-check", "version": "1.0.0", "updated": "2026-12-02"},
     {"name": "inbox-triage", "version": "1.1.0", "updated": "2026-12-02"},
     {"name": "lesson-plan", "version": "1.0.0", "updated": "2026-12-02"},
     {"name": "meeting-prep", "version": "1.1.0", "updated": "2026-12-02"},
