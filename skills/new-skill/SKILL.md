@@ -1,7 +1,7 @@
 ---
 name: new-skill
 description: "Turns a repeat job into a new personal skill for any AI assistant by interviewing you about how you do it, then writing a versioned skill folder from the template. Use when: 'make a skill', 'new skill', 'turn this into a skill', 'teach my AI how I do X', 'I do this every week'."
-version: 1.1.0
+version: 1.1.1
 updated: 2026-12-02
 owner: you
 ---
@@ -33,7 +33,8 @@ Start from `skills/_template/` in the Skillsmith folder and fill it in:
 Aim for under 30 lines; never more than about 80. Long reference material goes in a `references/` file the skill
 points to.
 
-Show the finished files and wait for a yes. Then save it where their AI reads skills (see
+Run it through `docs/skill-checklist.md` and fix anything that fails. Show the finished files and
+wait for a yes. Then save it where their AI reads skills (see
 `docs/any-ai.md`), or, in a chat app, hand it over as a paste-ready block with where it goes. Then suggest they try it straight away
 with one of their trigger phrases.
 

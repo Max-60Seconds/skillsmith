@@ -1,7 +1,7 @@
 ---
 name: setup
 description: "Guided first-run setup for Skillsmith, for any AI assistant. Interviews the person about their role, weekly work and tools, checks which connectors they have, then writes their personal rules file and switches on the starter skills that fit. Use when: 'set me up', 'run setup', 'configure skillsmith', 'personalise my skills', 're-run setup', 'what skills should I have'."
-version: 1.1.0
+version: 1.1.1
 updated: 2026-12-02
 owner: you
 ---
@@ -88,6 +88,8 @@ reads them, using their row in `docs/any-ai.md`:
 - **If you can't** (claude.ai, ChatGPT, Gemini and other chat apps): give one paste-ready block per
   item, each headed with exactly where it goes (for example "ChatGPT → Settings → Personalization →
   Custom instructions"). Combine core habits and personal rules into one rules block, short enough for that box.
+
+Before saving or handing over, run each skill through `docs/skill-checklist.md`.
 
 Finally, **record** what was set up. If you can edit files, write `skillsmith.json` next to their
 rules

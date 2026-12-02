@@ -1,5 +1,8 @@
 # Changelog — new-skill
 
+## 1.1.1 — 2026-12-02
+- Runs every skill through `docs/skill-checklist.md` before saving.
+
 ## 1.1.0 — 2026-12-02
 - Saves new skills wherever your AI reads them, or as a paste-ready block.
 - New skills use the short structure: Ask first, Steps, Check, Never.

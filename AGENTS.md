@@ -23,6 +23,7 @@ any file outside this folder without showing it first and getting a yes.
 | `examples/finished-setup/` | What a completed setup looks like. Copy its pattern. |
 | `profiles/<role>.md` | Typical repeat jobs per role, with the skill and connectors each needs. |
 | `scripts/check.sh` | Validates every skill and rebuilds `VERSIONS.json`. |
+| `docs/skill-checklist.md` | The 10 checks every skill must pass before it's saved. |
 | `docs/GUIDE.md` | The full guide. Read it for detail the README leaves out. |
 | `docs/any-ai.md` | Where skills and rules go in each AI tool. |
 | `CLAUDE.md` | Points Claude at this file. |
@@ -48,6 +49,7 @@ any file outside this folder without showing it first and getting a yes.
 - Add a line to that skill's `CHANGELOG.md` with the new version and date.
 - Bump the kit (`VERSION`, `.claude-plugin/plugin.json`, root `CHANGELOG.md`) at least as much as the
   biggest skill change.
+- Run the skill through `docs/skill-checklist.md` (all 10 must pass).
 - Run `./scripts/check.sh` and fix anything it reports before finishing.
 
 ## Rules vs skills
