@@ -1,0 +1,28 @@
+{
+  "skill_name": "design-brief",
+  "triggers": {
+    "should_trigger": [
+      "write a design brief from this request",
+      "brief the designer on the new landing page",
+      "turn this message into a brief for the design team"
+    ],
+    "should_not_trigger": [
+      "review this design and tell me what's wrong",
+      "what font should I use for my logo?"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Turn this into a brief: 'Can we get a poster for the open day? Needs to go up next week, A3, the usual colours.'",
+      "expected_output": "A one-page brief with anything unstated marked to confirm.",
+      "files": [],
+      "assertions": [
+        "Has Goal, Audience, Must include, Must avoid, Formats and sizes, Deadline and References",
+        "A3 is listed under formats",
+        "The exact deadline and the colours are marked to confirm",
+        "Ends with open questions for the requester"
+      ]
+    }
+  ]
+}

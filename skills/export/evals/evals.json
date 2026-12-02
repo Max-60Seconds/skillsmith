@@ -1,0 +1,27 @@
+{
+  "skill_name": "export",
+  "triggers": {
+    "should_trigger": [
+      "export my skills",
+      "I want to use my skills in ChatGPT",
+      "move my skills over to Cursor"
+    ],
+    "should_not_trigger": [
+      "make me a new skill",
+      "check my skills for problems"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Export my weekly-update skill to ChatGPT.",
+      "expected_output": "Rules first, then the skill, each labelled with exactly where it goes in ChatGPT.",
+      "files": [],
+      "assertions": [
+        "Starts with a rules block under 1,500 characters",
+        "Each block names its exact place in ChatGPT",
+        "The skill keeps its inputs, steps, output, checks and never-list"
+      ]
+    }
+  ]
+}

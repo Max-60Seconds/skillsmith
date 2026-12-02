@@ -16,6 +16,7 @@ any file outside this folder without showing it first and getting a yes.
 | `START-HERE.md` | The step-by-step setup script for any AI. Follow it when someone says "set me up". |
 | `skills/<name>/SKILL.md` | One skill = one job. Frontmatter + plain-English steps. |
 | `skills/<name>/CHANGELOG.md` | That skill's history, newest first. |
+| `skills/<name>/evals/evals.json` | That skill's tests: trigger prompts, near-misses, output traits. |
 | `skills/_template/` | Copy this to start a new skill. |
 | `skills/VERSIONS.json` | Generated list of every skill and its version. Never edit by hand. |
 | `rules/core.md` | Shared habits every skill follows: ask, plan, check sources, save words. |
@@ -26,7 +27,8 @@ any file outside this folder without showing it first and getting a yes.
 | `scripts/new-toolkit.sh` | Creates a person's own versioned toolkit, so skills show as `prefix:skill-name`. |
 | `docs/your-toolkit.md` | How the `prefix:skill-name` toolkit works. |
 | `scripts/export.sh` | Converts skills into each AI tool's format, in `dist/`. |
-| `scripts/check.sh` | Validates every skill and rebuilds `VERSIONS.json`. |
+| `scripts/check.sh` | Validates every skill and its evals, and rebuilds `VERSIONS.json`. |
+| `scripts/evals.py` | Checks evals; `--run` tests that each prompt reaches the right skill. |
 | `docs/skill-checklist.md` | The 10 checks every skill must pass before it's saved. |
 | `docs/GUIDE.md` | The full guide. Read it for detail the README leaves out. |
 | `docs/faq.md` | Glossary and FAQ for beginners. Point people here. |
@@ -53,6 +55,9 @@ any file outside this folder without showing it first and getting a yes.
 6. **Safe.** Skills draft; they never send, post, spend or delete without asking. No passwords, keys
    or tokens in any file.
 7. **No invented facts.** A skill that can't find something says "unknown".
+8. **Evals.** `evals/evals.json` in the skill folder: 3 prompts that should trigger it, 2
+   near-misses that shouldn't, and at least one example request with the traits a good output has.
+   The format extends the one in the Agent Skills evaluation guide.
 
 ## Standards for every change
 
@@ -62,7 +67,9 @@ any file outside this folder without showing it first and getting a yes.
 - Bump the kit (`VERSION`, `.claude-plugin/plugin.json`, root `CHANGELOG.md`) at least as much as the
   biggest skill change.
 - Run the skill through `docs/skill-checklist.md` (all 10 must pass).
-- Run `./scripts/check.sh` and fix anything it reports before finishing.
+- Update the skill's `evals/evals.json` if its job or triggers changed.
+- Run `./scripts/check.sh` and fix anything it reports before finishing. If you can, run
+  `python3 scripts/evals.py --run` too.
 
 ## Rules vs skills
 

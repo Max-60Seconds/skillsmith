@@ -1,0 +1,28 @@
+{
+  "skill_name": "support-reply",
+  "triggers": {
+    "should_trigger": [
+      "reply to this support ticket",
+      "draft an answer to this customer's question",
+      "how should I answer this complaint from a customer?"
+    ],
+    "should_not_trigger": [
+      "write a help article about resetting passwords",
+      "sort my inbox"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Draft a reply. Customer: 'I was charged twice this month!' Policy: duplicate charges are refunded within 5 working days once confirmed.",
+      "expected_output": "A short, kind reply using only the policy given, plus sources for the agent.",
+      "files": [],
+      "assertions": [
+        "Acknowledges the double charge in the first line",
+        "Says refunds take up to 5 working days once confirmed",
+        "Does not promise a refund before it's confirmed",
+        "Under 120 words, with a sources line for the agent"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "skill_name": "meeting-prep",
+  "triggers": {
+    "should_trigger": [
+      "prep me for my next meeting",
+      "who am I meeting at 2pm and what do I need to know?",
+      "brief me before my call with the new supplier"
+    ],
+    "should_not_trigger": [
+      "move my 2pm meeting to tomorrow",
+      "write up the notes from the meeting I just had"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Prep me for my 3pm with Jordan Lee about the renewal. Last email: Jordan asked for a 10% discount on 14 November.",
+      "expected_output": "A one-screen brief in the fixed format, with unknowns marked.",
+      "files": [],
+      "assertions": [
+        "Has Why, Who, Last time, Aim for and Watch out",
+        "Mentions the 10% discount request dated 14 November",
+        "Says \"unknown\" for anything not given, such as Jordan's role",
+        "Under 150 words"
+      ]
+    }
+  ]
+}

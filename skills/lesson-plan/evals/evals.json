@@ -1,0 +1,28 @@
+{
+  "skill_name": "lesson-plan",
+  "triggers": {
+    "should_trigger": [
+      "plan a lesson on photosynthesis for year 9",
+      "I need a 50-minute lesson on fractions for tomorrow",
+      "help me teach the causes of the First World War"
+    ],
+    "should_not_trigger": [
+      "mark these essays against the rubric",
+      "write an email to a parent about homework"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Plan a 60-minute lesson on the water cycle for 11-year-olds. They find evaporation confusing.",
+      "expected_output": "A lesson plan whose minutes add up to 60, with a check for understanding.",
+      "files": [],
+      "assertions": [
+        "Has Aim, Starter, Main, Check for understanding and Prepare",
+        "The minutes add up to exactly 60",
+        "At least one activity targets evaporation",
+        "No invented curriculum codes"
+      ]
+    }
+  ]
+}

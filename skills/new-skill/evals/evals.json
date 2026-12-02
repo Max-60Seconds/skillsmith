@@ -1,0 +1,28 @@
+{
+  "skill_name": "new-skill",
+  "triggers": {
+    "should_trigger": [
+      "make me a skill",
+      "turn this into a skill: I chase late invoices every Monday",
+      "teach my AI how I write proposals"
+    ],
+    "should_not_trigger": [
+      "run setup again",
+      "what skills do I have installed?"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make me a skill. Every Monday I check which invoices are overdue and email the client.",
+      "expected_output": "An interview one question at a time, then a skill in the standard shape shown before saving.",
+      "files": [],
+      "assertions": [
+        "Asks one question at a time, starting with the job",
+        "The skill has Inputs, Steps, Output, Check and Never",
+        "The skill drafts the chaser emails and never sends them",
+        "Shows the files and waits for a yes before saving"
+      ]
+    }
+  ]
+}

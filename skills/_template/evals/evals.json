@@ -1,0 +1,26 @@
+{
+  "skill_name": "my-skill",
+  "triggers": {
+    "should_trigger": [
+      "trigger one",
+      "trigger two",
+      "something else a person would say"
+    ],
+    "should_not_trigger": [
+      "a request that sounds close but is another job",
+      "another near-miss"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "A realistic request, with the details the skill needs",
+      "expected_output": "What a good result looks like, in one line",
+      "files": [],
+      "assertions": [
+        "A yes/no trait of a good output",
+        "Another yes/no trait"
+      ]
+    }
+  ]
+}

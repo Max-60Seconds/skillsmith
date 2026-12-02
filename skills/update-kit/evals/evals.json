@@ -1,0 +1,27 @@
+{
+  "skill_name": "update-kit",
+  "triggers": {
+    "should_trigger": [
+      "update my skillsmith kit",
+      "is there a new version of skillsmith?",
+      "get the latest skills"
+    ],
+    "should_not_trigger": [
+      "export my skills to Copilot",
+      "tidy my skills"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Update my kit. I'm on 1.4.0 and I've changed weekly-update to default to investors.",
+      "expected_output": "The version jump, what changed per skill, and merged skills that keep the personal edit.",
+      "files": [],
+      "assertions": [
+        "Names the installed and latest versions",
+        "The merged weekly-update still defaults to investors",
+        "Asks for a yes before overwriting any skill"
+      ]
+    }
+  ]
+}

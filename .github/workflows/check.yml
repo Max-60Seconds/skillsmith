@@ -5,5 +5,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: ./scripts/check.sh
-      - run: git diff --exit-code skills/VERSIONS.json || (echo "Run ./scripts/check.sh and commit VERSIONS.json" && exit 1)
+      - name: Check skills
+        run: ./scripts/check.sh
+      - name: VERSIONS.json is up to date
+        run: git diff --exit-code skills/VERSIONS.json || (echo "Run ./scripts/check.sh and commit VERSIONS.json" && exit 1)
+      - name: Evals are complete
+        run: python3 scripts/evals.py
+      - name: Routing evals (runs only if an ANTHROPIC_API_KEY secret is set)
+        if: ${{ env.ANTHROPIC_API_KEY != '' }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 scripts/evals.py --run

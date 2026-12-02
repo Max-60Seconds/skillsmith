@@ -1,0 +1,28 @@
+{
+  "skill_name": "setup",
+  "triggers": {
+    "should_trigger": [
+      "set me up",
+      "run the skillsmith setup",
+      "what skills should I have for my job?"
+    ],
+    "should_not_trigger": [
+      "make me a skill for chasing invoices",
+      "update my kit"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "set me up",
+      "expected_output": "A warm three-line hello, then one question per message, then a plan to approve.",
+      "files": [],
+      "assertions": [
+        "The first message explains skills and rules in three short lines",
+        "Asks only one question per message",
+        "Shows a plan and waits for a yes before writing anything",
+        "Never asks for a password or key"
+      ]
+    }
+  ]
+}

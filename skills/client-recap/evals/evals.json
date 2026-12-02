@@ -1,0 +1,28 @@
+{
+  "skill_name": "client-recap",
+  "triggers": {
+    "should_trigger": [
+      "recap the client call",
+      "what did we agree with the client yesterday?",
+      "write the client update after this morning's call"
+    ],
+    "should_not_trigger": [
+      "prep me for tomorrow's client call",
+      "write my weekly update"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Recap the call with the client. Notes: agreed to move launch to 9 March; Priya sends the new designs by Friday; they asked about pricing for a second site, we said we'd come back.",
+      "expected_output": "Decisions, actions with owners and dates, open questions and the next touchpoint.",
+      "files": [],
+      "assertions": [
+        "Lists the launch moving to 9 March as a decision",
+        "Priya sending designs by Friday appears as an action with owner and date",
+        "Second-site pricing is an open question, not a promise",
+        "Under 200 words"
+      ]
+    }
+  ]
+}

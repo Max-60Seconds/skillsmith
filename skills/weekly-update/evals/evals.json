@@ -1,0 +1,28 @@
+{
+  "skill_name": "weekly-update",
+  "triggers": {
+    "should_trigger": [
+      "write my weekly update for my manager",
+      "what did I get done this week? turn it into a friday update",
+      "draft the status report for the team from my week"
+    ],
+    "should_not_trigger": [
+      "recap the call I just had with the client",
+      "what's on my calendar next week?"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write my weekly update for my manager. This week: signed the office lease on Tuesday, interviewed two designers, still waiting on legal to approve the supplier contract.",
+      "expected_output": "A short draft under four headings, each line an outcome traced to what was said.",
+      "files": [],
+      "assertions": [
+        "Has the headings Done, In progress, Blocked and Next week, in that order",
+        "Every line starts with an outcome, not an activity",
+        "Lists legal as the blocker for the supplier contract",
+        "Under 200 words and says nothing about work that wasn't mentioned"
+      ]
+    }
+  ]
+}

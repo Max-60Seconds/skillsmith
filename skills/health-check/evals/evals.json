@@ -1,0 +1,27 @@
+{
+  "skill_name": "health-check",
+  "triggers": {
+    "should_trigger": [
+      "check my skills",
+      "are my skills ok?",
+      "health check my skills and rules"
+    ],
+    "should_not_trigger": [
+      "update skillsmith to the latest version",
+      "make me a skill for invoices"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Check my skills. I have weekly-update and status-report, and both write my Friday update.",
+      "expected_output": "One line per skill with a status, the file and field, and a proposed fix.",
+      "files": [],
+      "assertions": [
+        "Flags weekly-update and status-report as overlapping (Merge)",
+        "Every problem names the file and field",
+        "Proposes fixes without applying them"
+      ]
+    }
+  ]
+}

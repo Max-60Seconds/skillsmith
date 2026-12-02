@@ -1,0 +1,28 @@
+{
+  "skill_name": "candidate-screen",
+  "triggers": {
+    "should_trigger": [
+      "screen this CV for the account manager role",
+      "is this candidate a good fit for the job?",
+      "shortlist these applicants against the job description"
+    ],
+    "should_not_trigger": [
+      "write a job description for a new designer",
+      "draft an offer letter for the candidate we picked"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Screen this CV for a bookkeeper role. Must-haves: 2+ years bookkeeping, Xero. CV: 'Bookkeeper at a dental practice, 2021–2024. Tools: QuickBooks, Excel.'",
+      "expected_output": "A verdict that follows from the must-haves, every judgement quoting the CV.",
+      "files": [],
+      "assertions": [
+        "Verdict is Maybe or No, not Yes",
+        "Xero is marked not shown or not met, quoting the tools line",
+        "Bookkeeping experience is marked met, quoting the 2021–2024 line",
+        "Nothing about age, gender, health or family"
+      ]
+    }
+  ]
+}

@@ -20,7 +20,7 @@ Ask one at a time; skip anything already said.
 5. **Good looks like**: what makes the result good, and what would make them redo it.
 
 ## Steps
-1. Read `examples/good-vs-bad.md`, then copy `skills/_template/`.
+1. Read `examples/good-vs-bad.md`, then copy `skills/_template/` (including `evals/`).
 2. Fill it in: triggers go after `Use when:`; answer 5 becomes the Output and Check; hard
    lines go in Never. Leave out anything the core habits already cover.
 3. Run it through `docs/skill-checklist.md` and fix what fails.
@@ -33,6 +33,7 @@ Ask one at a time; skip anything already said.
 ```text
 skills/<name>/SKILL.md       version 1.0.0 · today's date · owner: their first name
 skills/<name>/CHANGELOG.md   "## 1.0.0 — <date>" then "- First version."
+skills/<name>/evals/evals.json   their triggers, 2 near-misses, and answer 5 as traits
 Try it now: say "<one of their trigger phrases>"
 ```
 

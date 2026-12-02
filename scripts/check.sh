@@ -41,5 +41,8 @@ done
   (IFS=$'\n'; echo "${rows[*]-}") | sed '$!s/$/,/'; echo '  ]'; echo '}'; } > skills/VERSIONS.json
 [ ! -f .claude-plugin/plugin.json ] || [ "$(cat VERSION)" = "$(sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' .claude-plugin/plugin.json)" ] \
   || bad "VERSION and .claude-plugin/plugin.json version differ"
+if command -v python3 >/dev/null; then python3 scripts/evals.py --skills skills | grep -v '^✓' || true
+  python3 scripts/evals.py --skills skills >/dev/null || fail=1
+else echo "! python3 not found: evals not checked"; fi
 grep -q "^## $(cat VERSION) " CHANGELOG.md || bad "CHANGELOG.md has no '## $(cat VERSION)' entry"
 [ $fail -eq 0 ] && echo "✓ all skills valid · VERSIONS.json updated"; exit $fail

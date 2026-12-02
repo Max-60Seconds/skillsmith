@@ -1,0 +1,28 @@
+{
+  "skill_name": "inbox-triage",
+  "triggers": {
+    "should_trigger": [
+      "triage my inbox",
+      "what emails need a reply from me?",
+      "go through my unread email and tell me what I missed"
+    ],
+    "should_not_trigger": [
+      "write a newsletter to all our customers",
+      "find the invoice email from last March"
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Triage these three unread emails: 1) a client asking if Thursday still works, 2) a newsletter from a software vendor, 3) my manager asking for the budget by end of day.",
+      "expected_output": "Each email in exactly one group, with drafts for the urgent ones.",
+      "files": [],
+      "assertions": [
+        "Every email appears exactly once",
+        "The manager's budget request is in Reply now",
+        "The newsletter is in Read later or Ignore",
+        "Drafts are offered as drafts, not sent"
+      ]
+    }
+  ]
+}
