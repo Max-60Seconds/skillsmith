@@ -1,8 +1,18 @@
 {
-  "version": "1.2.0",
+  "kit_version": "1.5.0",
   "ai": "claude-code",
   "role": "operations",
-  "skills": ["weekly-update", "meeting-prep", "supplier-chase"],
-  "connectors": { "gmail": "connected", "google-calendar": "connected", "google-drive": "manual" },
+  "prefix": null,
+  "toolkit": null,
+  "skills": [
+    "weekly-update",
+    "meeting-prep",
+    "supplier-chase"
+  ],
+  "connectors": {
+    "gmail": "connected",
+    "calendar": "connected",
+    "drive": "manual"
+  },
   "set_up": "2026-12-02"
 }
