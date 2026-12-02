@@ -1,7 +1,7 @@
 ---
 name: setup
 description: "Guided first-run setup for Skillsmith, for any AI assistant. Interviews the person about their role, weekly work and tools, checks which connectors they have, then writes their personal rules file and switches on the starter skills that fit. Use when: 'set me up', 'run setup', 'configure skillsmith', 'personalise my skills', 're-run setup', 'what skills should I have'."
-version: 1.1.1
+version: 1.1.2
 updated: 2026-12-02
 owner: you
 ---
@@ -53,8 +53,8 @@ Keep a running summary. Do not ask a question you can answer from an earlier rep
    Never guess: only list a tool you can see.
 2. Show them in one plain list: "I can already reach: …".
 3. Compare with what their chosen jobs need (each profile lists the connectors per job). For each gap,
-   say what it would unlock in one line, and where to add it in their AI (its connectors, apps,
-   extensions or MCP settings). Do not install anything yourself.
+   say what it would unlock in one line and point to its card in `connectors/` (how to connect it in
+   their AI, and the fallback). Do not install anything yourself.
 4. Ask: "Any other tools you use daily that I can't see?" Note them as `manual` — skills will ask
    for a paste or file instead of fetching.
 

@@ -22,6 +22,7 @@ any file outside this folder without showing it first and getting a yes.
 | `rules/personal.template.md` | The person's own always-on rules; setup fills it in. |
 | `examples/good-vs-bad.md` | A weak skill next to a strong one, and why. Read before writing a skill. |
 | `examples/finished-setup/` | What a completed setup looks like. Copy its pattern. |
+| `connectors/<tool>.md` | What each tool unlocks, how to connect it in each AI, and the fallback. |
 | `profiles/<role>.md` | Typical repeat jobs per role, with the skill and connectors each needs. |
 | `scripts/check.sh` | Validates every skill and rebuilds `VERSIONS.json`. |
 | `docs/skill-checklist.md` | The 10 checks every skill must pass before it's saved. |

@@ -1,5 +1,8 @@
 # Changelog — setup
 
+## 1.1.2 — 2026-12-02
+- Points to `connectors/` cards for missing tools.
+
 ## 1.1.1 — 2026-12-02
 - Runs every skill through `docs/skill-checklist.md` before saving.
 
