@@ -3,6 +3,21 @@
 The kit's version lives in `VERSION` and `.claude-plugin/plugin.json`. Each skill also has its own
 version and `CHANGELOG.md`. Bump the kit at least as much as the biggest skill change in a release.
 
+## 1.5.0 — 2026-12-02
+Tested end to end (Claude Code and a chat app, both run as a new user), then tightened for precise results.
+- Every skill now reads Inputs, Steps, Output, Check, Never: inputs with defaults, one fixed output
+  format, yes/no checks. `check.sh` enforces the shape. Setup is half the length.
+- Evals for every skill (`evals/evals.json`): 3 trigger prompts, 2 near-misses, and the traits of a
+  good output. `scripts/evals.py` checks them and runs a routing test with any AI; CI checks them.
+- Core habits are shorter (930 characters) and add "follow the skill": use its format, run its checks.
+  Rules now fit ChatGPT's 1,500-character box.
+- Current places for each AI in `docs/any-ai.md`: Claude Code loads `~/.claude/rules/` by itself;
+  Codex, Cursor and Copilot read skill folders as they are.
+- `export.sh` gives each tool its skill folders and rules (`TOOL=` for one tool).
+- `install.sh` links all five helpers; `new-toolkit.sh` works without a git name and cleans up if it fails.
+- If you made your own skills: rename `## Ask first` to `## Inputs` and add an `## Output` section
+  (say "check my skills" and it will offer to).
+
 ## 1.4.0 — 2026-12-02
 - Skills follow the open Agent Skills standard: only `name` and `description` at the top level;
   `version`, `updated` and `owner` move under `metadata:`. Every skill passes Anthropic's skill
