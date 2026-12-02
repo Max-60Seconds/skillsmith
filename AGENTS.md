@@ -13,6 +13,7 @@ any file outside this folder without showing it first and getting a yes.
 
 | Path | What it is |
 |---|---|
+| `START-HERE.md` | The step-by-step setup script for any AI. Follow it when someone says "set me up". |
 | `skills/<name>/SKILL.md` | One skill = one job. Frontmatter + plain-English steps. |
 | `skills/<name>/CHANGELOG.md` | That skill's history, newest first. |
 | `skills/_template/` | Copy this to start a new skill. |

@@ -22,7 +22,7 @@
 1. **[Download skillsmith.zip](https://github.com/Max-60Seconds/skillsmith/releases/latest/download/skillsmith.zip)**
 2. **Give it to your AI.** Open the folder (Claude Code, Codex, Cursor) or upload the zip to a chat
    (ChatGPT, Gemini, claude.ai).
-3. **Say "set me up".**
+3. **Say "set me up".** (Chat app ignoring the files? Upload [START-HERE.md](START-HERE.md) too.)
 
 Your AI asks what you do and which tools you use, then sets up your rules and skills. Nothing is saved
 until you say yes.
