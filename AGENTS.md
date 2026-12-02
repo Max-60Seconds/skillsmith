@@ -41,9 +41,15 @@ any file outside this folder without showing it first and getting a yes.
    folder) and `description` at the top level; `version` (x.y.z), `updated` (YYYY-MM-DD) and `owner`
    under `metadata:`. No other top-level fields.
 3. **The description** says what the skill does, then `Use when:` with 3–5 real trigger phrases.
-4. **Body**, in this order: a `Follows: rules/core.md · Tools: …` line (tools or `manual`), then
-   `## Ask first`, `## Steps`, `## Check`, `## Never`.
-5. **Short.** Aim for under 30 lines, never more than about 80. Don't repeat `rules/core.md`. Long reference material goes in `references/` inside the skill folder.
+4. **Body**, in this order: a ``Follows: core habits (`rules/core.md`) · Tools: …`` line (tools, or
+   `manual` with what to paste), then five sections:
+   - `## Inputs`: what it needs, each with where it comes from, a default, or "ask".
+   - `## Steps`: numbered, in the person's own way of working.
+   - `## Output`: one fixed format (a short template), so every run looks the same.
+   - `## Check`: `- [ ]` lines answerable yes or no; one asks for sources.
+   - `## Never`: the hard lines.
+5. **Short.** Aim for 30 lines below the frontmatter; `check.sh` stops at 60. Don't repeat
+   `rules/core.md`. Long reference material goes in `references/` inside the skill folder.
 6. **Safe.** Skills draft; they never send, post, spend or delete without asking. No passwords, keys
    or tokens in any file.
 7. **No invented facts.** A skill that can't find something says "unknown".

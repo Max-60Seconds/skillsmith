@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Anatomy of a skill: frontmatter with name, description, version; then steps, checks and never rules">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Anatomy of a skill: frontmatter with name, description, version; then inputs, steps, output, checks and never rules">
   <rect width="1200" height="420" rx="24" fill="#1B1A2E"/>
   <g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="19">
     <rect x="60" y="50" width="560" height="320" rx="16" fill="#26243D"/>
@@ -10,8 +10,8 @@
       <text x="90" y="182"><tspan fill="#FFC857">description:</tspan> "Gets you ready…</text>
       <text x="90" y="210"><tspan fill="#FFC857">metadata:</tspan> version 1.0.0</text>
       <text x="90" y="238" fill="#8F86A8">---</text>
-      <text x="90" y="274"><tspan fill="#FF6B35">## Steps</tspan></text>
-      <text x="90" y="306"><tspan fill="#FF6B35">## Check</tspan></text>
+      <text x="90" y="274"><tspan fill="#FF6B35">## Inputs</tspan><tspan dx="44" fill="#FF6B35">## Steps</tspan></text>
+      <text x="90" y="306"><tspan fill="#FF6B35">## Output</tspan><tspan dx="44" fill="#FF6B35">## Check</tspan></text>
       <text x="90" y="338"><tspan fill="#FF6B35">## Never</tspan></text>
     </g>
   </g>
@@ -27,6 +27,6 @@
     <text x="714" y="204" font-size="22" font-weight="700" fill="#FFF8EE">Versioned</text>
     <text x="714" y="232" font-size="17" fill="#CFC6E0">Every change bumps it and adds a changelog line.</text>
     <text x="714" y="294" font-size="22" font-weight="700" fill="#FFF8EE">How you do the job</text>
-    <text x="714" y="322" font-size="17" fill="#CFC6E0">Your steps, what "good" means, and hard lines.</text>
+    <text x="714" y="322" font-size="17" fill="#CFC6E0">Inputs, your steps, one output, checks, hard lines.</text>
   </g>
 </svg>

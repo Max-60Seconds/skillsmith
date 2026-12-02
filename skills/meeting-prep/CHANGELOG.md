@@ -1,5 +1,8 @@
 # Changelog — meeting-prep
 
+## 1.2.0 — 2026-12-02
+- Inputs with defaults, a fixed output format; checks that every attendee is listed.
+
 ## 1.1.1 — 2026-12-02
 - Version details moved under `metadata:` to follow the Agent Skills standard.
 

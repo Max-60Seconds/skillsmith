@@ -11,5 +11,5 @@ Gmail and Google Calendar connected, and no Drive.
 | `skills/supplier-chase/` | `~/.claude/skills/` | A new skill made with `new-skill` |
 | `skillsmith.json` | `~/.claude/` | The record setup reads when it runs again |
 
-**For AI:** copy this pattern. Personalise only the `Tools:` line, the "Ask first" defaults and the
+**For AI:** copy this pattern. Personalise only the `Tools:` line, the Inputs defaults and the
 person's own wording. Keep the structure from `AGENTS.md` exactly.

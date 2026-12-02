@@ -129,10 +129,11 @@ metadata:
 ---
 
 # Meeting prep
-Follows: rules/core.md · Tools: calendar, gmail, drive
-## Ask first    ← clarifying questions, only if needed
+Follows: core habits (rules/core.md) · Tools: calendar, gmail, drive
+## Inputs       ← what it needs, with defaults
 ## Steps        ← how you do the job
-## Check        ← what "good" means
+## Output       ← one fixed shape for the result
+## Check        ← yes/no tests of "good"
 ## Never        ← hard lines
 ```
 

@@ -1,27 +1,39 @@
 ---
 name: meeting-prep
-description: "A one-screen brief before your next meeting: who's coming, what's open, what to get out of it. Use when: 'prep me for my next meeting', 'who am I meeting', 'brief me on this call'."
+description: "A one-screen brief before your next meeting: who's coming, what's open and what to get out of it. Use when: 'prep me for my next meeting', 'who am I meeting', 'brief me on this call', 'get me ready for my 2pm'."
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   updated: "2026-12-02"
   owner: "sam"
 ---
 
 # Meeting prep
 
-Follows: `rules/core.md` · Tools: google-calendar, gmail · Drive: manual (ask Sam to paste notes)
+Follows: core habits (`rules/core.md`) · Tools: calendar, gmail · drive: `manual` (ask Sam to paste notes)
 
-## Ask first
-- Which meeting, if it isn't the next one? Any notes or docs to paste in?
+## Inputs
+- **Meeting**: default the next one in your calendar.
+- **Your aim**: ask only if the invite doesn't make it obvious.
 
 ## Steps
 1. Find the meeting and its attendees.
-2. Read the latest emails with them, newest first. Stop at five.
-3. Write: **Why** (1 line) · **Who** (1 line each) · **Last time** · **Aim for** (3) · **Watch out**.
+2. Read the latest emails and docs with them, newest first. Stop at five.
+3. Fill in the brief below. Anything you can't find says "unknown".
+
+## Output
+```text
+Why:        <one line>
+Who:        <name> · <role> · <last contact, date>   (one line each)
+Last time:  <what was agreed, with the date>
+Aim for:    1. … 2. … 3. …
+Watch out:  <open issues or risks>
+```
 
 ## Check
 - [ ] Every fact has a source, or says "unknown".
-- [ ] Fits on one screen.
+- [ ] Every attendee on the invite is listed under Who.
+- [ ] It fits on one screen (under 150 words).
 
 ## Never
-- Email attendees or change the invite.
+- Email the attendees or change the invite.
+- Guess someone's role or what they want.

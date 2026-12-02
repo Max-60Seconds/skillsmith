@@ -9,19 +9,26 @@ metadata:
 
 # Supplier chase
 
-Follows: `rules/core.md` · Tools: gmail
+Follows: core habits (`rules/core.md`) · Tools: gmail
 
-## Ask first
-- Which suppliers, if not all? How many days counts as overdue (default: 5 working days)?
+## Inputs
+- **Suppliers**: default all of them.
+- **Overdue after**: default 5 working days.
 
 ## Steps
 1. Find threads where Sam asked a supplier something and got no reply in that window.
-2. List them: supplier, what was asked, days waiting. Oldest first.
-3. Draft a short, friendly chaser for each, quoting the original ask and date.
+2. List them oldest first.
+3. Draft a short, friendly chaser for each, quoting the original ask and its date.
+
+## Output
+```text
+<supplier> · <what was asked> · <days waiting>
+   Draft: <chaser, under 60 words>
+```
 
 ## Check
 - [ ] Each chaser quotes the real ask and date from the thread.
-- [ ] No supplier already replied since.
+- [ ] No supplier on the list has replied since.
 
 ## Never
 - Send the chasers. Save them as drafts.

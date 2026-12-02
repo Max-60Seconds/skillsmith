@@ -30,21 +30,30 @@ metadata:
 
 # Follow-up draft
 
-Follows: `rules/core.md` · Tools: gmail, google-calendar
+Follows: core habits (`rules/core.md`) · Tools: gmail, calendar (or `manual`: paste the notes)
 
-## Ask first
-- Which meeting, if not the last one? Anything agreed that isn't in the notes?
+## Inputs
+- **Meeting**: default the last one in your calendar.
+- **Anything agreed that isn't in the notes**: ask.
 
 ## Steps
-1. Read the meeting notes (or ask for them) and the last email thread with the attendees.
-2. Draft: thanks (1 line), what we agreed (bullets), next steps with owners and dates, sign-off.
+1. Read the meeting notes and the last email thread with the attendees.
+2. Draft the email below.
+
+## Output
+~~~text
+Thanks: <one line>
+What we agreed: - …
+Next steps: - <step> · <owner> · <date>
+<sign-off>
+~~~
 
 ## Check
 - [ ] Every agreed point and date comes from the notes or thread.
 - [ ] Under 150 words.
 
 ## Never
-- Send it. Save as a draft.
+- Send it. Save it as a draft.
 ```
 
 ## Why the good one works
@@ -53,7 +62,9 @@ Follows: `rules/core.md` · Tools: gmail, google-calendar
 |---|---|---|
 | **Job** | "All email needs": five jobs | One job: the follow-up after a meeting |
 | **When to use** | "Helps with emails": the AI can't tell when | Real phrases a person would say |
-| **Steps** | "Do your best work" | What to read, then the exact shape of the draft |
+| **Inputs** | None | What it needs, with defaults |
+| **Steps** | "Do your best work" | What to read, then what to write |
+| **Output** | Anything goes | One fixed shape, every time |
 | **Checks** | None | Two yes/no checks, one about sources |
 | **Safety** | Nothing stops it sending | `## Never` keeps it a draft |
 | **Versioned** | No | Yes, with a changelog |

@@ -9,19 +9,26 @@ metadata:
 
 # My skill
 
-Follows: `rules/core.md` · Tools: gmail, calendar <!-- or "manual": ask for a paste -->
+Follows: core habits (`rules/core.md`) · Tools: gmail, calendar (or `manual`: paste …)
 
-## Ask first
-- The one or two things you must know before starting (only if not already clear).
+## Inputs
+- **The one thing it must know**: where to find it, or ask.
+- **A setting with a default**: default …
 
 ## Steps
 1. Gather: what to read, newest first.
 2. Do: the work, your way.
-3. Hand over: the format you want.
+3. Fill in the output below. Anything not found says "unknown".
+
+## Output
+```text
+Heading: <what goes here>
+Heading: - <one line each>
+```
 
 ## Check
 - [ ] Every fact has a source, or says "unknown".
-- [ ] What makes it good for you.
+- [ ] A yes/no test of what makes it good for you.
 
 ## Never
 - Send, post, spend or delete without a yes.
