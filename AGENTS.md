@@ -20,6 +20,7 @@ any file outside this folder without showing it first and getting a yes.
 | `skills/VERSIONS.json` | Generated list of every skill and its version. Never edit by hand. |
 | `rules/core.md` | Shared habits every skill follows: ask, plan, check sources, save words. |
 | `rules/personal.template.md` | The person's own always-on rules; setup fills it in. |
+| `examples/finished-setup/` | What a completed setup looks like. Copy its pattern. |
 | `profiles/<role>.md` | Typical repeat jobs per role, with the skill and connectors each needs. |
 | `scripts/check.sh` | Validates every skill and rebuilds `VERSIONS.json`. |
 | `docs/GUIDE.md` | The full guide. Read it for detail the README leaves out. |
