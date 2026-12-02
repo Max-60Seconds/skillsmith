@@ -34,7 +34,7 @@ Ask in this order. Skip anything you already know or that `skillsmith.json` hold
    version, and run it through `docs/skill-checklist.md`.
 5. Save, following their row in `docs/any-ai.md`. Can edit files: show each file as you write it,
    add to existing files and ask before replacing anything. With a prefix: run
-   `scripts/new-toolkit.sh <prefix>` and save the skills and a copy of the rules there too. Chat
+   `scripts/new-toolkit.sh <prefix>`, save the skills in its `skills/` and a copy of the personal rules as `rules/personal.md`. Chat
    app: paste-ready blocks (Output 2), rules under 1,500 characters per box.
 6. Save the record (Output 3) and wrap up (Output 4).
 
