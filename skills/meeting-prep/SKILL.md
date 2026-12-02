@@ -1,9 +1,10 @@
 ---
 name: meeting-prep
 description: "A one-screen brief before your next meeting: who's coming, what's open, what to get out of it. Use when: 'prep me for my next meeting', 'who am I meeting', 'brief me on this call'."
-version: 1.1.0
-updated: 2026-12-02
-owner: you
+metadata:
+  version: "1.1.1"
+  updated: "2026-12-02"
+  owner: "you"
 ---
 
 # Meeting prep

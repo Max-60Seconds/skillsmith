@@ -1,5 +1,8 @@
 # Changelog — new-skill
 
+## 1.2.1 — 2026-12-02
+- Version details moved under `metadata:` to follow the Agent Skills standard.
+
 ## 1.2.0 — 2026-12-02
 - Saves into the person's own `prefix:` toolkit when they have one.
 

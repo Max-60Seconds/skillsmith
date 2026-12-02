@@ -1,5 +1,8 @@
 # Changelog — setup
 
+## 1.3.2 — 2026-12-02
+- Version details moved under `metadata:` to follow the Agent Skills standard.
+
 ## 1.3.1 — 2026-12-02
 - Connecting tools is left to the AI app's own settings; removed the connector cards.
 

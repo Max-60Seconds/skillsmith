@@ -1,9 +1,10 @@
 ---
 name: support-reply
 description: "Drafts a reply to a customer support message: clear, kind and correct. Use when: 'reply to this ticket', 'draft a support answer', 'how do I answer this customer'."
-version: 1.0.0
-updated: 2026-12-02
-owner: you
+metadata:
+  version: "1.0.1"
+  updated: "2026-12-02"
+  owner: "you"
 ---
 
 # Support reply

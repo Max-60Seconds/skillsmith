@@ -1,9 +1,10 @@
 ---
 name: health-check
 description: "Reviews all your installed skills and rules and reports what's broken, overlapping or out of date, with fixes to approve. Use when: 'check my skills', 'health check', 'are my skills ok', 'tidy my skills'."
-version: 1.0.0
-updated: 2026-12-02
-owner: you
+metadata:
+  version: "1.0.1"
+  updated: "2026-12-02"
+  owner: "you"
 ---
 
 # Health check

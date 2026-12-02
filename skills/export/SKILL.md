@@ -1,9 +1,10 @@
 ---
 name: export
 description: "Converts your skills into the format another AI tool reads (ChatGPT, Gemini, Cursor, Copilot, Codex, Claude). Use when: 'export my skills', 'use my skills in ChatGPT', 'move my skills to Cursor', 'convert my skills'."
-version: 1.0.0
-updated: 2026-12-02
-owner: you
+metadata:
+  version: "1.0.1"
+  updated: "2026-12-02"
+  owner: "you"
 ---
 
 # Export

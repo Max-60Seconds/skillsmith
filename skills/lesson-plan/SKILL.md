@@ -1,9 +1,10 @@
 ---
 name: lesson-plan
 description: "Plans one lesson from a topic and a class: aims, timings, activities and a quick check for understanding. Use when: 'plan a lesson on', 'lesson plan for year 9', 'help me teach this topic'."
-version: 1.0.0
-updated: 2026-12-02
-owner: you
+metadata:
+  version: "1.0.1"
+  updated: "2026-12-02"
+  owner: "you"
 ---
 
 # Lesson plan

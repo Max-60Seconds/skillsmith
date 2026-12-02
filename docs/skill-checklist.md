@@ -6,7 +6,8 @@ what fails, then show the person the result.** All ten should be "yes".
 1. **One job.** Does it do exactly one thing? (No "and" in the name.)
 2. **Name.** Is `name` kebab-case and the same as the folder name?
 3. **Triggers.** Does the description end with `Use when:` and 3–5 phrases a real person would say?
-4. **Version.** Is `version` x.y.z, bumped for this change, with today's date in `updated`?
+4. **Version.** Is `metadata.version` x.y.z, bumped for this change, with today's date in
+   `metadata.updated`, and no extra top-level fields?
 5. **Changelog.** Does `CHANGELOG.md` have an entry for this exact version?
 6. **Structure.** Is the body `Follows: rules/core.md · Tools: …`, then `## Ask first`, `## Steps`,
    `## Check`, `## Never`, in that order?

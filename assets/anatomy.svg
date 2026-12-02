@@ -8,10 +8,10 @@
       <text x="90" y="126" fill="#8F86A8">---</text>
       <text x="90" y="154"><tspan fill="#FFC857">name:</tspan> meeting-prep</text>
       <text x="90" y="182"><tspan fill="#FFC857">description:</tspan> "Gets you ready…</text>
-      <text x="90" y="210"><tspan fill="#FFC857">version:</tspan> 1.0.0</text>
+      <text x="90" y="210"><tspan fill="#FFC857">metadata:</tspan> version 1.0.0</text>
       <text x="90" y="238" fill="#8F86A8">---</text>
       <text x="90" y="274"><tspan fill="#FF6B35">## Steps</tspan></text>
-      <text x="90" y="306"><tspan fill="#FF6B35">## Checks</tspan></text>
+      <text x="90" y="306"><tspan fill="#FF6B35">## Check</tspan></text>
       <text x="90" y="338"><tspan fill="#FF6B35">## Never</tspan></text>
     </g>
   </g>

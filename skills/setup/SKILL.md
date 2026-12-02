@@ -1,9 +1,10 @@
 ---
 name: setup
 description: "Guided first-run setup for Skillsmith, for any AI assistant. Interviews the person about their role, weekly work and tools, checks which connectors they have, then writes their personal rules file and switches on the starter skills that fit. Use when: 'set me up', 'run setup', 'configure skillsmith', 'personalise my skills', 're-run setup', 'what skills should I have'."
-version: 1.3.1
-updated: 2026-12-02
-owner: you
+metadata:
+  version: "1.3.2"
+  updated: "2026-12-02"
+  owner: "you"
 ---
 
 # Setup — your guided first run

@@ -3,6 +3,15 @@
 The kit's version lives in `VERSION` and `.claude-plugin/plugin.json`. Each skill also has its own
 version and `CHANGELOG.md`. Bump the kit at least as much as the biggest skill change in a release.
 
+## 1.4.0 — 2026-12-02
+- Skills follow the open Agent Skills standard: only `name` and `description` at the top level;
+  `version`, `updated` and `owner` move under `metadata:`. Every skill passes Anthropic's skill
+  validator.
+- `check.sh` now also checks that the name matches the folder, the name format, and that there are no
+  non-standard top-level fields.
+- Docs, template, examples and artwork updated to match. If you made your own skills, move those three
+  fields under `metadata:` (say "check my skills" and it will offer to do it).
+
 ## 1.3.3 — 2026-12-02
 - README: mostly text again, broken up by a few graphics, with a new animated setup-chat demo.
 

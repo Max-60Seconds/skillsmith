@@ -1,9 +1,10 @@
 ---
 name: weekly-update
 description: "Writes your end-of-week update from what actually happened. Use when: 'write my weekly update', 'what did I do this week', 'friday update', 'ops report'."
-version: 1.1.0
-updated: 2026-12-02
-owner: sam
+metadata:
+  version: "1.1.0"
+  updated: "2026-12-02"
+  owner: "sam"
 ---
 
 # Weekly update

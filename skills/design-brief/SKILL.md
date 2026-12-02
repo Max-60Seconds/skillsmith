@@ -1,9 +1,10 @@
 ---
 name: design-brief
 description: "Turns a messy request into a clear one-page design brief a designer can start from. Use when: 'write a design brief', 'brief the designer', 'turn this into a brief'."
-version: 1.0.0
-updated: 2026-12-02
-owner: you
+metadata:
+  version: "1.0.1"
+  updated: "2026-12-02"
+  owner: "you"
 ---
 
 # Design brief

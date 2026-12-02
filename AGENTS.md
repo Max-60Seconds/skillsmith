@@ -37,8 +37,9 @@ any file outside this folder without showing it first and getting a yes.
 ## Standards for every skill
 
 1. **One job.** If it has "and" in the name, it's probably two skills.
-2. **Frontmatter** has `name` (kebab-case, same as the folder), `description`, `version` (x.y.z),
-   `updated` (YYYY-MM-DD) and `owner`.
+2. **Frontmatter** follows the open Agent Skills standard: `name` (lowercase, dashes, same as the
+   folder) and `description` at the top level; `version` (x.y.z), `updated` (YYYY-MM-DD) and `owner`
+   under `metadata:`. No other top-level fields.
 3. **The description** says what the skill does, then `Use when:` with 3–5 real trigger phrases.
 4. **Body**, in this order: a `Follows: rules/core.md · Tools: …` line (tools or `manual`), then
    `## Ask first`, `## Steps`, `## Check`, `## Never`.
@@ -49,7 +50,7 @@ any file outside this folder without showing it first and getting a yes.
 
 ## Standards for every change
 
-- Bump the skill's `version`: **patch** for wording or a fix, **minor** for a new step, input or
+- Bump the skill's `metadata.version`: **patch** for wording or a fix, **minor** for a new step, input or
   output, **major** when something is removed or behaves differently.
 - Add a line to that skill's `CHANGELOG.md` with the new version and date.
 - Bump the kit (`VERSION`, `.claude-plugin/plugin.json`, root `CHANGELOG.md`) at least as much as the

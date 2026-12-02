@@ -1,9 +1,10 @@
 ---
 name: candidate-screen
 description: "Screens a CV against the role and gives a clear yes, maybe or no with reasons. Use when: 'screen this CV', 'is this candidate a fit', 'shortlist these applicants'."
-version: 1.0.0
-updated: 2026-12-02
-owner: you
+metadata:
+  version: "1.0.1"
+  updated: "2026-12-02"
+  owner: "you"
 ---
 
 # Candidate screen

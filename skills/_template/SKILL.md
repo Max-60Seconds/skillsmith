@@ -1,9 +1,10 @@
 ---
 name: my-skill
 description: "What it does, in one sentence. Use when: 'trigger one', 'trigger two', 'trigger three'."
-version: 1.0.0
-updated: YYYY-MM-DD
-owner: your-name
+metadata:
+  version: "1.0.0"
+  updated: "YYYY-MM-DD"
+  owner: "your-name"
 ---
 
 # My skill

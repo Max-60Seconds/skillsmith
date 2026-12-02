@@ -1,9 +1,10 @@
 ---
 name: client-recap
 description: "Turns a client call or project week into a short recap with decisions, actions and owners. Use when: 'recap the client call', 'write the client update', 'what did we agree with the client'."
-version: 1.0.0
-updated: 2026-12-02
-owner: you
+metadata:
+  version: "1.0.1"
+  updated: "2026-12-02"
+  owner: "you"
 ---
 
 # Client recap

@@ -22,9 +22,10 @@ high quality. Use best practices.
 ---
 name: follow-up-draft
 description: "Drafts a follow-up email after a meeting, from the notes and the last thread. Use when: 'draft a follow-up', 'write the follow-up to today's call', 'send them a recap'."
-version: 1.0.0
-updated: 2026-12-02
-owner: you
+metadata:
+  version: "1.0.0"
+  updated: "2026-12-02"
+  owner: "you"
 ---
 
 # Follow-up draft

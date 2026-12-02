@@ -1,9 +1,10 @@
 ---
 name: supplier-chase
 description: "Finds suppliers who owe you a reply or a delivery and drafts polite chasers. Use when: 'chase my suppliers', 'who hasn't replied', 'what's overdue from suppliers'."
-version: 1.0.0
-updated: 2026-12-02
-owner: sam
+metadata:
+  version: "1.0.0"
+  updated: "2026-12-02"
+  owner: "sam"
 ---
 
 # Supplier chase

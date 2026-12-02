@@ -1,9 +1,10 @@
 ---
 name: inbox-triage
 description: "Sorts unread email into what needs you and drafts the quick replies. Use when: 'triage my inbox', 'what needs a reply', 'what did I miss'."
-version: 1.1.0
-updated: 2026-12-02
-owner: you
+metadata:
+  version: "1.1.1"
+  updated: "2026-12-02"
+  owner: "you"
 ---
 
 # Inbox triage

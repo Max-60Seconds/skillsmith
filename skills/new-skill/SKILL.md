@@ -1,9 +1,10 @@
 ---
 name: new-skill
 description: "Turns a repeat job into a new personal skill for any AI assistant by interviewing you about how you do it, then writing a versioned skill folder from the template. Use when: 'make a skill', 'new skill', 'turn this into a skill', 'teach my AI how I do X', 'I do this every week'."
-version: 1.2.0
-updated: 2026-12-02
-owner: you
+metadata:
+  version: "1.2.1"
+  updated: "2026-12-02"
+  owner: "you"
 ---
 
 # New skill — teach your AI one job
@@ -27,7 +28,7 @@ If you haven't yet, read `examples/good-vs-bad.md` first.
 Start from `skills/_template/` in the Skillsmith folder and fill it in:
 
 - `SKILL.md` frontmatter: `name`, a `description` that says what it does **and** lists the trigger
-  phrases, `version: 1.1.0`, today's date in `updated`, `owner`.
+  phrases, then `metadata:` with `version: "1.0.0"`, today's date in `updated`, and `owner`.
 - Body: `Follows: rules/core.md · Tools: …`, then `## Ask first` (the clarifying questions),
   `## Steps`, `## Check`, `## Never`. Leave out anything `rules/core.md` already covers.
 - `CHANGELOG.md`: one line, `1.0.0 — <date> — first version`.

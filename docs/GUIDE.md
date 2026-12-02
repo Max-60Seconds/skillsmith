@@ -122,9 +122,10 @@ No connectors? Every skill still works; it asks you to paste things in.
 ---
 name: meeting-prep
 description: "Gets you ready for your next meeting… Use when: 'prep me for my next meeting', …"
-version: 1.0.0
-updated: 2026-12-02
-owner: you
+metadata:
+  version: "1.0.0"
+  updated: "2026-12-02"
+  owner: "you"
 ---
 
 # Meeting prep
