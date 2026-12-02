@@ -26,10 +26,11 @@ Start from `skills/_template/` in the Skillsmith folder and fill it in:
 
 - `SKILL.md` frontmatter: `name`, a `description` that says what it does **and** lists the trigger
   phrases, `version: 1.1.0`, today's date in `updated`, `owner`.
-- Body: the steps, the tools, the checks, and what it must never do.
+- Body: `Follows: rules/core.md · Tools: …`, then `## Ask first` (the clarifying questions),
+  `## Steps`, `## Check`, `## Never`. Leave out anything `rules/core.md` already covers.
 - `CHANGELOG.md`: one line, `1.0.0 — <date> — first version`.
 
-Keep `SKILL.md` under about 80 lines. Long reference material goes in a `references/` file the skill
+Aim for under 30 lines; never more than about 80. Long reference material goes in a `references/` file the skill
 points to.
 
 Show the finished files and wait for a yes. Then save it where their AI reads skills (see

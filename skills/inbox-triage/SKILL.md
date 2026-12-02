@@ -1,32 +1,26 @@
 ---
 name: inbox-triage
-description: "Sorts your unread email into reply now, reply today, read later and ignore, and drafts the quick replies for you to check. Use when: 'triage my inbox', 'what needs a reply', 'clear my email', 'what did I miss'."
-version: 1.0.0
+description: "Sorts unread email into what needs you and drafts the quick replies. Use when: 'triage my inbox', 'what needs a reply', 'what did I miss'."
+version: 1.1.0
 updated: 2026-12-02
 owner: you
 ---
 
 # Inbox triage
 
-Get to the emails that matter, fast.
+Follows: `rules/core.md` · Tools: gmail <!-- or "manual" -->
 
-## Your setup
-
-- Tools: gmail   <!-- setup fills this in -->
+## Ask first
+- How far back (default: 48 hours)?
 
 ## Steps
+1. Read unread email in that window.
+2. Sort: **Reply now** · **Reply today** · **Read later** · **Ignore**. One line each: sender, subject, why.
+3. Draft short replies for "Reply now", in the person's tone.
 
-1. Read unread email from the last 48 hours (or the window they name).
-2. Sort into four groups: **Reply now** (someone is waiting or it is time-sensitive), **Reply today**,
-   **Read later**, **Ignore** (newsletters, notifications).
-3. For each "Reply now" email, write a short draft reply in the person's tone.
-4. Show the list with one line per email: sender, subject, why it's in that group.
-
-## Checks
-
+## Check
 - [ ] Nothing from a real person is in "Ignore".
-- [ ] Drafts are saved as drafts, never sent.
+- [ ] Drafts saved as drafts.
 
 ## Never
-
-- Send, archive, delete or label email without asking.
+- Send, archive, delete or label without a yes.

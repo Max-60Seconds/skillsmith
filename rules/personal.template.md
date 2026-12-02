@@ -15,6 +15,4 @@
 {{hard_lines}}
 
 ## Habits
-- Check what you can before asking me. Ask at most three questions at once.
-- Never invent a name, number, date or source. Say "unknown" instead.
-- Say plainly when something failed or was skipped.
+- Also follow the core habits in `skillsmith-core.md` (ask, plan, check sources, save words).

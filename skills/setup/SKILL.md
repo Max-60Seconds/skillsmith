@@ -75,18 +75,19 @@ Ask: "Shall I set these up?" Wait for a clear yes.
 
 ## Step 5 — Write the files
 
-On yes, fill `rules/personal.template.md` with their answers and fill each chosen skill's
-`## Your setup` section with the connectors you found (or `manual`). Then put them where their AI
+On yes, fill `rules/personal.template.md` with their answers and set each chosen skill's
+`Tools:` line to the connectors you found (or `manual`). Always include `rules/core.md`: every skill
+follows it. Then put them where their AI
 reads them, using their row in `docs/any-ai.md`:
 
 - **If you can edit files** (Claude Code, Codex, Cursor, Copilot): write the rules and skill files to
   the paths in that row. Add to existing instruction files; never overwrite them. Show each file or
-  diff first, and ask before replacing anything that already exists. For Claude Code, save rules as
-  `~/.claude/rules/skillsmith-personal.md` and add the line `@~/.claude/rules/skillsmith-personal.md`
-  to `~/.claude/CLAUDE.md`.
+  diff first, and ask before replacing anything that already exists. For Claude Code, save both rule files in
+  `~/.claude/rules/` (`skillsmith-core.md`, `skillsmith-personal.md`) and add an `@` line for each to
+  `~/.claude/CLAUDE.md`.
 - **If you can't** (claude.ai, ChatGPT, Gemini and other chat apps): give one paste-ready block per
   item, each headed with exactly where it goes (for example "ChatGPT → Settings → Personalization →
-  Custom instructions"). Keep the rules block short enough for that box.
+  Custom instructions"). Combine core habits and personal rules into one rules block, short enough for that box.
 
 Finally, **record** what was set up. If you can edit files, write `skillsmith.json` next to their
 rules

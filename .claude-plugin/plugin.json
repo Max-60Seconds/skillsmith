@@ -1,7 +1,7 @@
 {
   "name": "skillsmith",
-  "version": "1.0.0",
-  "description": "A friendly starter kit for Claude skills and rules. Run /skillsmith:setup and Claude interviews you, maps your tools and sets itself up for the way you work.",
+  "version": "1.1.0",
+  "description": "Teach any AI how you work: starter skills and rules. Run /skillsmith:setup and it interviews you, maps your tools and sets itself up for the way you work.",
   "author": { "name": "Max-60Seconds", "url": "https://github.com/Max-60Seconds" },
   "homepage": "https://github.com/Max-60Seconds/skillsmith#readme",
   "repository": "https://github.com/Max-60Seconds/skillsmith",

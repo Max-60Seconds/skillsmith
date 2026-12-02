@@ -17,9 +17,11 @@ any file outside this folder without showing it first and getting a yes.
 | `skills/<name>/CHANGELOG.md` | That skill's history, newest first. |
 | `skills/_template/` | Copy this to start a new skill. |
 | `skills/VERSIONS.json` | Generated list of every skill and its version. Never edit by hand. |
-| `rules/personal.template.md` | Always-on habits; setup fills it in. |
+| `rules/core.md` | Shared habits every skill follows: ask, plan, check sources, save words. |
+| `rules/personal.template.md` | The person's own always-on rules; setup fills it in. |
 | `profiles/<role>.md` | Typical repeat jobs per role, with the skill and connectors each needs. |
 | `scripts/check.sh` | Validates every skill and rebuilds `VERSIONS.json`. |
+| `docs/GUIDE.md` | The full guide. Read it for detail the README leaves out. |
 | `docs/any-ai.md` | Where skills and rules go in each AI tool. |
 | `CLAUDE.md` | Points Claude at this file. |
 | `VERSION`, `.claude-plugin/` | The kit's version and Claude plugin manifest. Keep them in step. |
@@ -30,9 +32,9 @@ any file outside this folder without showing it first and getting a yes.
 2. **Frontmatter** has `name` (kebab-case, same as the folder), `description`, `version` (x.y.z),
    `updated` (YYYY-MM-DD) and `owner`.
 3. **The description** says what the skill does, then `Use when:` with 3–5 real trigger phrases.
-4. **Body sections**, in this order: `## Your setup` (tools or `manual`), `## Steps`, `## Checks`,
-   `## Never`.
-5. **Short.** Under about 80 lines. Long reference material goes in `references/` inside the skill folder.
+4. **Body**, in this order: a `Follows: rules/core.md · Tools: …` line (tools or `manual`), then
+   `## Ask first`, `## Steps`, `## Check`, `## Never`.
+5. **Short.** Aim for under 30 lines, never more than about 80. Don't repeat `rules/core.md`. Long reference material goes in `references/` inside the skill folder.
 6. **Safe.** Skills draft; they never send, post, spend or delete without asking. No passwords, keys
    or tokens in any file.
 7. **No invented facts.** A skill that can't find something says "unknown".

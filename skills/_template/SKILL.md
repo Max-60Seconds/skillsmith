@@ -1,6 +1,6 @@
 ---
 name: my-skill
-description: "One sentence on what this does. Use when: 'trigger phrase one', 'trigger phrase two', 'trigger phrase three'."
+description: "What it does, in one sentence. Use when: 'trigger one', 'trigger two', 'trigger three'."
 version: 1.0.0
 updated: YYYY-MM-DD
 owner: your-name
@@ -8,24 +8,19 @@ owner: your-name
 
 # My skill
 
-One or two lines: the job, and who the result is for.
+Follows: `rules/core.md` · Tools: gmail, calendar <!-- or "manual": ask for a paste -->
 
-## Your setup
-
-- Tools: gmail, google-calendar   <!-- or "manual" — the skill will ask for a paste or file -->
+## Ask first
+- The one or two things you must know before starting (only if not already clear).
 
 ## Steps
+1. Gather: what to read, newest first.
+2. Do: the work, your way.
+3. Hand over: the format you want.
 
-1. Gather: what to read first, and from where.
-2. Do: the work itself, in your order.
-3. Check: run the checks below. Fix and re-check before handing over.
-4. Hand over: the format you want it in.
-
-## Checks
-
-- [ ] What makes it good
-- [ ] What would make you redo it
+## Check
+- [ ] Every fact has a source, or says "unknown".
+- [ ] What makes it good for you.
 
 ## Never
-
-- Send, post, spend or delete without asking first.
+- Send, post, spend or delete without a yes.

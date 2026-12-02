@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Skillsmith — teach Claude how you work">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Skillsmith — teach AI how you work">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1B1A2E"/><stop offset="1" stop-color="#2D1E3A"/>
@@ -22,8 +22,8 @@
   <!-- wordmark -->
   <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
     <text x="96" y="190" font-size="88" font-weight="800" fill="#FFF8EE" letter-spacing="-2">skill<tspan fill="url(#ember)">smith</tspan></text>
-    <text x="100" y="246" font-size="28" fill="#CFC6E0">Teach Claude how <tspan font-weight="700" fill="#FFF8EE">you</tspan> work.</text>
-    <text x="100" y="300" font-size="18" fill="#8F86A8" letter-spacing="3">SKILLS · RULES · GUIDED SETUP</text>
+    <text x="100" y="246" font-size="28" fill="#CFC6E0">Teach AI how <tspan font-weight="700" fill="#FFF8EE">you</tspan> work.</text>
+    <text x="100" y="300" font-size="18" fill="#8F86A8" letter-spacing="3">SKILLS · RULES · ANY AI</text>
   </g>
   <!-- anvil -->
   <g transform="translate(860 120)">

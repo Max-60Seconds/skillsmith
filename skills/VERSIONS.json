@@ -1,10 +1,10 @@
 {
-  "kit": "1.0.0",
+  "kit": "1.1.0",
   "skills": [
-    {"name": "inbox-triage", "version": "1.0.0", "updated": "2026-12-02"},
-    {"name": "meeting-prep", "version": "1.0.0", "updated": "2026-12-02"},
-    {"name": "new-skill", "version": "1.0.0", "updated": "2026-12-02"},
-    {"name": "setup", "version": "1.0.0", "updated": "2026-12-02"},
-    {"name": "weekly-update", "version": "1.0.0", "updated": "2026-12-02"}
+    {"name": "inbox-triage", "version": "1.1.0", "updated": "2026-12-02"},
+    {"name": "meeting-prep", "version": "1.1.0", "updated": "2026-12-02"},
+    {"name": "new-skill", "version": "1.1.0", "updated": "2026-12-02"},
+    {"name": "setup", "version": "1.1.0", "updated": "2026-12-02"},
+    {"name": "weekly-update", "version": "1.1.0", "updated": "2026-12-02"}
   ]
 }
