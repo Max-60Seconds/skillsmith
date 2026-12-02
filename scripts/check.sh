@@ -16,7 +16,7 @@ for f in skills/*/SKILL.md; do
   rows+=("    {\"name\": \"$n\", \"version\": \"$v\", \"updated\": \"$u\"}")
 done
 { echo '{'; echo "  \"kit\": \"$(cat VERSION)\","; echo '  "skills": ['
-  (IFS=$'\n'; echo "${rows[*]}") | sed '$!s/$/,/'; echo '  ]'; echo '}'; } > skills/VERSIONS.json
+  (IFS=$'\n'; echo "${rows[*]-}") | sed '$!s/$/,/'; echo '  ]'; echo '}'; } > skills/VERSIONS.json
 [ "$(cat VERSION)" = "$(sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' .claude-plugin/plugin.json)" ] \
   || { echo "✗ VERSION and plugin.json version differ"; fail=1; }
 [ $fail -eq 0 ] && echo "✓ all skills valid · VERSIONS.json updated"; exit $fail

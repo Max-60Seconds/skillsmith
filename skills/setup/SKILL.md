@@ -1,7 +1,7 @@
 ---
 name: setup
 description: "Guided first-run setup for Skillsmith, for any AI assistant. Interviews the person about their role, weekly work and tools, checks which connectors they have, then writes their personal rules file and switches on the starter skills that fit. Use when: 'set me up', 'run setup', 'configure skillsmith', 'personalise my skills', 're-run setup', 'what skills should I have'."
-version: 1.2.0
+version: 1.3.0
 updated: 2026-12-02
 owner: you
 ---
@@ -41,7 +41,9 @@ Then ask these one at a time. Offer clear options where it fits (a multiple-choi
 2. **Repeat jobs.** "What do you do every week that you wish took less time?" Offer the profile's
    suggestions as options. Let them pick several.
 3. **How they like answers.** Short and direct, or detailed with reasoning? British or American spelling?
-4. **Hard lines.** "Is there anything your AI should never do without asking you?" Offer: send emails or
+4. **Your prefix.** "Want your own toolkit, so your skills show up as `yourname:skill-name`?"
+   Suggest their first name or team, lowercase. Skip if they'd rather not. See `docs/your-toolkit.md`.
+5. **Hard lines.** "Is there anything your AI should never do without asking you?" Offer: send emails or
    messages, spend money, delete things, post publicly. Pre-select all four.
 
 Keep a running summary. Do not ask a question you can answer from an earlier reply.
@@ -80,6 +82,9 @@ On yes, fill `rules/personal.template.md` with their answers and set each chosen
 follows it. Then put them where their AI
 reads them, using their row in `docs/any-ai.md`:
 
+- **If they chose a prefix:** create their toolkit with `scripts/new-toolkit.sh <prefix>` (or the
+  same layout by hand), put their skills in its `skills/` folder, and give them the two install
+  lines from `docs/your-toolkit.md`. In other AIs, export with `PREFIX=<prefix>`.
 - **If you can edit files** (Claude Code, Codex, Cursor, Copilot): write the rules and skill files to
   the paths in that row. Add to existing instruction files; never overwrite them. Show each file or
   diff first, and ask before replacing anything that already exists. For Claude Code, save both rule files in

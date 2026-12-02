@@ -9,8 +9,8 @@
     {"name": "inbox-triage", "version": "1.1.0", "updated": "2026-12-02"},
     {"name": "lesson-plan", "version": "1.0.0", "updated": "2026-12-02"},
     {"name": "meeting-prep", "version": "1.1.0", "updated": "2026-12-02"},
-    {"name": "new-skill", "version": "1.1.2", "updated": "2026-12-02"},
-    {"name": "setup", "version": "1.2.0", "updated": "2026-12-02"},
+    {"name": "new-skill", "version": "1.2.0", "updated": "2026-12-02"},
+    {"name": "setup", "version": "1.3.0", "updated": "2026-12-02"},
     {"name": "support-reply", "version": "1.0.0", "updated": "2026-12-02"},
     {"name": "update-kit", "version": "1.0.0", "updated": "2026-12-02"},
     {"name": "weekly-update", "version": "1.1.0", "updated": "2026-12-02"}

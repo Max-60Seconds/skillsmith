@@ -1,5 +1,8 @@
 # Changelog — setup
 
+## 1.3.0 — 2026-12-02
+- Offers a personal toolkit so skills show up as `prefix:skill-name`.
+
 ## 1.2.0 — 2026-12-02
 - Five more roles: recruiter, consultant, teacher, designer, support.
 

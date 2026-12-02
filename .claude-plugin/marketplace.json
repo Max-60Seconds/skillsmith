@@ -1,7 +1,16 @@
 {
   "name": "skillsmith",
-  "owner": { "name": "Max-60Seconds" },
+  "owner": {
+    "name": "Max-60Seconds"
+  },
+  "metadata": {
+    "description": "Teach any AI how you work: starter skills, rules and a guided setup."
+  },
   "plugins": [
-    { "name": "skillsmith", "source": "./", "description": "Starter skills and rules with a guided setup." }
+    {
+      "name": "skillsmith",
+      "source": "./",
+      "description": "Starter skills and rules with a guided setup."
+    }
   ]
 }

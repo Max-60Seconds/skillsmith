@@ -1,5 +1,8 @@
 # Changelog — new-skill
 
+## 1.2.0 — 2026-12-02
+- Saves into the person's own `prefix:` toolkit when they have one.
+
 ## 1.1.2 — 2026-12-02
 - Reads `examples/good-vs-bad.md` before writing.
 
