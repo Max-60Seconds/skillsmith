@@ -29,58 +29,17 @@ until you say yes.
 
 ## What you get
 
-### 🧠 Rules your AI always follows
+<p align="center"><img src="assets/rules.svg" alt="Rules your AI always follows: built-in core habits and your own rules from setup" width="100%"></p>
 
-Two short files that apply to every conversation:
+<p align="center"><img src="assets/skills.svg" alt="Eight starter skills: weekly update, meeting prep, inbox triage, candidate screen, client recap, lesson plan, design brief, support reply" width="100%"></p>
 
-- **Core habits** (built in): it asks up to three questions instead of guessing, says its plan in one
-  line before starting, backs every fact with a source or says "unknown", and keeps answers short.
-- **Your rules** (from setup): your role, how you like answers, and what it must never do without
-  asking, such as sending email, spending money, deleting things or posting.
+<p align="center"><img src="assets/helpers.svg" alt="Helpers: make me a skill, check my skills, update my kit, export my skills" width="100%"></p>
 
-### ⚒️ Starter skills, picked for your role
+<p align="center"><img src="assets/toolkit.svg" alt="Your own toolkit: your skills show up as /yourname:skill-name" width="100%"></p>
 
-Each one is a single job in about 25 lines. It asks what it needs, does the work, checks it, and
-hands you a draft.
-
-| Say this | Skill | You get |
-|---|---|---|
-| "Write my weekly update" | weekly-update | Done, in progress, blocked and next week, from your real meetings and email |
-| "Prep me for my next meeting" | meeting-prep | A one-screen brief: who's coming, what's open, what to aim for |
-| "Triage my inbox" | inbox-triage | Unread mail sorted by urgency, with quick replies drafted |
-| "Screen this CV" | candidate-screen | Yes, maybe or no, with reasons quoted from the CV |
-| "Recap the client call" | client-recap | Decisions, actions, owners and dates |
-| "Plan a lesson on…" | lesson-plan | Aims, timed activities and a check for understanding |
-| "Write a design brief" | design-brief | A one-page brief from a messy request |
-| "Reply to this ticket" | support-reply | A clear, kind answer based on your help docs |
-
-Setup picks the right ones from 10 roles: founder, sales, marketing, developer, operations, recruiter,
-consultant, teacher, designer and support.
-
-### 🛠️ Helpers that keep it tidy
-
-| Say this | What happens |
-|---|---|
-| "Make me a skill" | It asks five questions about a job you repeat and writes the skill for you |
-| "Check my skills" | Finds broken, overlapping or out-of-date skills and suggests fixes |
-| "Update my kit" | Brings in new Skillsmith releases without losing your own edits |
-| "Export my skills" | Converts them for ChatGPT, Gemini, Cursor, Copilot, Codex or Claude |
-
-### 🏷️ Your own toolkit: `yourname:skill-name`
-
-Pick a short prefix and your skills get their own home and their own names, such as
-`/acme:weekly-update` and `/acme:supplier-chase`. They stay together, don't clash with anyone else's,
-and a whole team can share them. [How it works →](docs/your-toolkit.md)
-
-### 🔌 Uses the tools you've already connected
-
-If your AI app is connected to Gmail, Calendar, Drive, Slack or your CRM, skills use them. If not,
-they still work: they ask you to paste things in.
-
-### 📦 Versioned, like software
-
-Every skill has a version number and a changelog, and an automatic check runs on every change. You
-can always see what changed, when and why. It's all plain text, yours to read and edit.
+Skills use the tools your AI app is already connected to (Gmail, Calendar, Slack…) and ask you to
+paste things in when it isn't. Every file is plain text with a version number.
+[How your own toolkit works →](docs/your-toolkit.md)
 
 ## Want the detail?
 
