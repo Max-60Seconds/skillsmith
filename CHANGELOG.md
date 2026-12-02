@@ -3,6 +3,9 @@
 The kit's version lives in `VERSION` and `.claude-plugin/plugin.json`. Each skill also has its own
 version and `CHANGELOG.md`. Bump the kit at least as much as the biggest skill change in a release.
 
+## 1.5.2 — 2026-12-02
+- README graphics: the setup chat uses Skillsmith's own ember-and-gold card instead of a macOS-style window.
+
 ## 1.5.1 — 2026-12-02
 - The guide, README and FAQ no longer show what's inside a skill file. They cover how to build a
   skill, how to tell your AI what to do, and how to change a skill: just tell it.
