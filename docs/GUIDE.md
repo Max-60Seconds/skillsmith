@@ -1,7 +1,7 @@
 # Skillsmith — the full guide
 
-The README is the short version. This is everything: for people who want the detail, and for AI
-assistants working in this repo (alongside [AGENTS.md](../AGENTS.md), which holds the standards).
+The README is the short version. This is everything you need as a person: how to install it, build
+skills and get good results. (AI assistants: your detail is in [AGENTS.md](../AGENTS.md).)
 
 ## Contents
 
@@ -9,9 +9,9 @@ assistants working in this repo (alongside [AGENTS.md](../AGENTS.md), which hold
 2. [Install](#2-install)
 3. [What setup does](#3-what-setup-does)
 4. [What's in the kit](#4-whats-in-the-kit)
-5. [Anatomy of a skill](#5-anatomy-of-a-skill)
-6. [Writing your own skill](#6-writing-your-own-skill)
-7. [Versions and changelogs](#7-versions-and-changelogs)
+5. [Build a skill](#5-build-a-skill)
+6. [Tell your AI what to do](#6-tell-your-ai-what-to-do)
+7. [Change a skill](#7-change-a-skill)
 8. [Rules vs skills](#8-rules-vs-skills)
 9. [Using it with any AI](#9-using-it-with-any-ai)
 10. [Safety](#10-safety)
@@ -26,7 +26,7 @@ weekly update looks like, what they should never do without asking.
   job comes up.
 - **A rule** is an always-on habit: tone, spelling, what to check, what never to do.
 
-Both are plain text. You can read them, edit them and keep them in git like any other document.
+Both are plain text, and your AI writes and changes them for you. You never need to edit them by hand.
 
 ## 2. Install
 
@@ -59,7 +59,7 @@ curl -fsSL https://raw.githubusercontent.com/Max-60Seconds/skillsmith/main/insta
 
 ## 3. What setup does
 
-The [`setup`](../skills/setup/SKILL.md) skill is a five-minute interview:
+Setup is a five-minute chat:
 
 1. **Which AI you use.** This decides where files go (see [any-ai.md](any-ai.md)).
 2. **Your role.** One of ten: founder, sales, marketing, developer, operations, recruiter,
@@ -80,31 +80,11 @@ Run it again any time; it only asks what has changed.
 
 ## 4. What's in the kit
 
-```
-skillsmith/
-├── README.md             ← the short version
-├── START-HERE.md         ← step-by-step setup script for any AI
-├── AGENTS.md             ← layout and standards, for any AI working here
-├── CLAUDE.md             ← points Claude at AGENTS.md
-├── docs/
-│   ├── GUIDE.md          ← this file
-│   ├── any-ai.md         ← where files go in each AI tool
-│   ├── your-toolkit.md   ← your own prefix:skill-name toolkit
-│   ├── skill-checklist.md← 10 checks every skill passes
-│   └── faq.md            ← glossary and FAQ
-├── skills/               ← helper and starter skills, each with evals/ (below)
-├── rules/                ← core habits + your personal rules
-├── profiles/             ← jobs and tools for 10 roles
-├── examples/             ← a finished setup, and a good vs bad skill
-├── scripts/              ← check.sh, evals.py, export.sh, new-toolkit.sh
-├── install.sh            ← Claude Code install without the plugin
-└── assets/               ← artwork
-```
+**Your own toolkit:** your skills under your own name, like `/sam:weekly-update`. See
+[your-toolkit.md](your-toolkit.md).
 
-**Your own toolkit:** see [your-toolkit.md](your-toolkit.md) for `prefix:skill-name` naming.
-
-**Helper skills:** `setup`, `new-skill`, `health-check` ("check my skills"), `update-kit`
-("update my kit"), `export` ("export my skills").
+**Helpers:** "set me up", "make me a skill", "check my skills", "update my kit" and
+"export my skills".
 
 | Starter skill | What it does | Best with |
 |---|---|---|
@@ -119,108 +99,58 @@ skillsmith/
 
 No connectors? Every skill still works; it asks you to paste things in.
 
-## 5. Anatomy of a skill
+## 5. Build a skill
 
-![Anatomy of a skill](../assets/anatomy.svg)
+Think of a job you do every week the same way. Then:
 
-```markdown
----
-name: meeting-prep
-description: "Gets you ready for your next meeting… Use when: 'prep me for my next meeting', …"
-metadata:
-  version: "1.0.0"
-  updated: "2026-12-02"
-  owner: "you"
----
+1. **Say "make me a skill".**
+2. **Answer five questions:** what the job is, what you'd say to start it, how you did it last
+   time, which tools it uses, and what makes the result good.
+3. **Check the plan.** Your AI shows you the skill it wrote, in plain words. Ask for changes.
+4. **Say yes.** It saves the skill where your AI reads it, and tells you a phrase to try it.
 
-# Meeting prep
-Follows: core habits (rules/core.md) · Tools: calendar, gmail, drive
-## Inputs       ← what it needs, with defaults
-## Steps        ← how you do the job
-## Output       ← one fixed shape for the result
-## Check        ← yes/no tests of "good"
-## Never        ← hard lines
-```
+Your AI does the rest: the format, the version number, the tests. You never need to see the file.
 
-Every skill follows the core habits in [rules/core.md](../rules/core.md): ask up to three
-clarifying questions instead of guessing, state the plan in one line, back every fact with a source
-(or say "unknown"), use the skill's output format and run its checks, and keep answers short. Because
-they're shared, each skill stays around 30 lines.
+## 6. Tell your AI what to do
 
-Four things make a skill precise:
+The same habits make skills work, and make any request work better:
 
-1. **A description with real trigger phrases.** That's how the AI knows when to use it.
-2. **Your steps, not generic ones.** Walk through the last time you did the job.
-3. **One output shape.** A short template, so every run looks the same and is easy to check.
-4. **Yes/no checks and hard lines.** What "good" means, and what it must never do.
+- **Use the words you'd naturally say.** "Prep me for my 2pm" starts the meeting-prep skill. If a
+  skill doesn't start, add your phrase to it: "also use this when I say …".
+- **Give it the context.** Which meeting, which client, which week. Paste the email or notes if it
+  can't reach them.
+- **Say what good looks like.** "Under 150 words", "lead with the decision", "British spelling",
+  "one line per person".
+- **Ask it to check its work.** "Check every date against the email before you show me."
+- **Say what it must never do.** "Don't send anything: draft it."
 
-## 6. Writing your own skill
+## 7. Change a skill
 
-Say "make me a skill" and the [`new-skill`](../skills/new-skill/SKILL.md) skill asks five questions:
-the job, the trigger phrases, the steps, the tools, and what good looks like. It writes the skill and
-its evals from the [template](../skills/_template/SKILL.md) and shows them to you before saving.
+Just tell your AI: "change my weekly-update so it's for investors", or "my meeting brief is too
+long". It updates the skill, keeps a note of what changed, and shows you before saving.
 
-By hand: copy `skills/_template/`, rename the folder, fill in the frontmatter, sections and
-`evals/evals.json`, keep it around 30 lines, and run `./scripts/check.sh`.
-
-### Testing a skill
-
-Each skill's `evals/evals.json` holds three prompts that should start it, two near-misses that
-shouldn't, and an example request with the traits a good answer has.
-
-- `./scripts/check.sh` checks every evals file is complete.
-- `python3 scripts/evals.py --run` asks an AI which skill each prompt belongs to and scores it. It
-  uses the `claude` command if you have it, or `EVAL_CMD` for any other AI.
-- No command line? `python3 scripts/evals.py --prompt` prints the test: paste it into any AI, save
-  its answer as `answer.json`, then run `python3 scripts/evals.py --score answer.json`.
-- For the example requests, run each prompt with the skill and check the answer against its
-  `assertions`, one yes/no at a time.
-
-## 7. Versions and changelogs
-
-Every skill has a `version` and its own `CHANGELOG.md`, newest first.
-
-| Change | Bump | Example |
-|---|---|---|
-| Wording or a fix | patch | 1.0.0 → 1.0.1 |
-| A new step, input or output | minor | 1.0.0 → 1.1.0 |
-| Something removed or behaving differently | major | 1.0.0 → 2.0.0 |
-
-The kit has its own version (`VERSION`, `.claude-plugin/plugin.json`, root `CHANGELOG.md`), bumped at
-least as much as the biggest skill change in a release.
-
-`./scripts/check.sh` checks every skill against the standards (frontmatter, the five sections,
-yes/no checks, length, a changelog entry for its version, complete evals), then rebuilds
-`skills/VERSIONS.json`. GitHub runs it on every push.
-
-Keep your own skills in a git repo and you get a full history of how your way of working changed.
+Not happy? Say "put it back". To tidy everything up, say "check my skills".
 
 ## 8. Rules vs skills
 
-|  | Rules | Skills |
-|---|---|---|
-| **When** | Always on | Only when the job comes up |
-| **Example** | "Short answers. Ask before sending email." | "How I prep for a sales call" |
-| **Size** | Under 1,500 characters in all | About 30 lines each |
-
-If it only matters for one job, it belongs in that job's skill.
+Rules are always on: "short answers", "ask before sending email". Skills only start when their job
+comes up: "how I prep for a sales call". If something only matters for one job, put it in that
+skill: say "add this to my meeting-prep skill".
 
 ## 9. Using it with any AI
 
-See [any-ai.md](any-ai.md) for exactly where rules and skills go in Claude, ChatGPT, Gemini, Codex,
-Cursor, Copilot and others.
+See [any-ai.md](any-ai.md) for where rules and skills go in Claude, ChatGPT, Gemini, Codex, Cursor,
+Copilot and others. Setup does this for you.
 
 ## 10. Safety
 
-- Setup never writes, overwrites or deletes a file without showing you first.
+- Nothing is saved, changed or deleted without showing you first.
 - Starter skills draft; they never send, post, spend or delete.
 - Nothing asks for or stores passwords or keys.
-- Every file is plain text you can read.
+- Every file is plain text, so anyone can read exactly what it says.
 
 ## 11. Contributing
 
-New starter skills and role profiles are welcome:
-
-1. Copy `skills/_template/` and follow the standards in [AGENTS.md](../AGENTS.md).
-2. Run `./scripts/check.sh`.
-3. Open a pull request. One job per skill, around 30 lines, with its evals.
+New starter skills and role profiles are welcome. Open the folder in your AI and say "make me a
+skill for the kit"; it follows the kit's standards. Then open a pull request. AI assistants: see
+[docs/for-ai/reference.md](for-ai/reference.md).

@@ -35,7 +35,7 @@ until you say yes.
 line, backs facts with a source, sticks to each skill's format and keeps answers short. Plus your own rules from setup: your tone,
 and what it must never do without asking, like sending email or spending money.
 
-**Starter skills, picked for your role.** Each is one job in about 30 lines. It asks what it needs,
+**Starter skills, picked for your role.** Each does one job. It asks what it needs,
 does the work in the same shape every time, checks it and hands you a draft. Every skill comes with
 tests, so you know it starts when it should.
 
@@ -53,12 +53,12 @@ Claude.
 <p align="center"><img src="assets/toolkit.svg" alt="Your own toolkit: your skills show up as /yourname:skill-name" width="100%"></p>
 
 **Works with what you've connected.** Skills use the tools your AI app already reaches (Gmail,
-Calendar, Slack…) and ask you to paste things in when it can't. Every file is plain text with a
-version number, so you can always see what changed.
+Calendar, Slack…) and ask you to paste things in when it can't. Every change is kept, so you can
+always see what changed or put it back.
 
 ## Want the detail?
 
-📖 **[The full guide](docs/GUIDE.md)**: anatomy of a skill, versions, every install option, contributing.<br>
+📖 **[The full guide](docs/GUIDE.md)**: build a skill, tell your AI what to do, every install option.<br>
 🧭 **[Using it with your AI](docs/any-ai.md)**: where files go in each tool.<br>
 🏷️ **[Your own toolkit](docs/your-toolkit.md)**: `prefix:skill-name`, shared with your team.<br>
 ❓ **[Glossary and FAQ](docs/faq.md)**: plain answers for beginners.

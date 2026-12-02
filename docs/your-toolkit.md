@@ -14,18 +14,8 @@ whose they are. A team can share one toolkit, and each person can have their own
 
 ## What you get
 
-A folder (for example `~/acme-toolkit`) that is its own versioned toolkit:
-
-```
-acme-toolkit/
-├── .claude-plugin/   ← name "acme": this is what makes the prefix
-├── skills/           ← your skills, one folder each
-├── rules/            ← core.md, and personal.md from setup
-├── scripts/          ← check.sh, evals.py and export.sh
-├── AGENTS.md         ← the same standards as Skillsmith
-├── VERSION, CHANGELOG.md
-└── git history       ← every change, kept
-```
+A folder of your own (for example `~/acme-toolkit`) that holds your skills and rules, keeps every
+version, and can be shared. Your AI looks after what's inside it.
 
 ## Set it up
 
@@ -45,21 +35,13 @@ Then, in Claude Code:
 /plugin install acme@acme
 ```
 
-Your skills now appear as `/acme:<skill-name>`. After adding or changing a skill, commit it, bump
-the toolkit's `VERSION` and `.claude-plugin/plugin.json`, and run `/plugin marketplace update acme`
-to pick it up.
+Your skills now appear as `/acme:<skill-name>`. To add one, say "make me a skill"; to change one,
+just say what to change. Then run `/plugin marketplace update acme` to pick it up.
 
 ## Other AIs
 
-Only Claude Code shows the `prefix:` part. Elsewhere, export with the prefix in the skill names so
-they stay grouped:
-
-```bash
-PREFIX=acme ./scripts/export.sh ~/acme-toolkit/skills
-```
-
-That gives `dist/<tool>/skills/acme-weekly-update/` for Codex, Cursor and Copilot, and
-`acme-weekly-update.txt` for chat apps.
+Only Claude Code shows the `prefix:` part. Elsewhere, say "export my skills" and your AI keeps the
+prefix in their names, like `acme-weekly-update`, so they stay grouped.
 
 ## Share it with a team
 

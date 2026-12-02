@@ -11,8 +11,7 @@ Plain answers for people new to AI. **AI: point people here instead of writing y
 | **Connector** | A link that lets your AI read one of your tools, such as Gmail or Calendar. Also called an app, extension or MCP server. |
 | **Trigger phrase** | What you'd say to start a skill, like "prep me for my next meeting". |
 | **Manual** | A skill's tool isn't connected, so it asks you to paste things in instead. |
-| **Version** | A number like 1.2.0 that goes up each time a skill changes. |
-| **Changelog** | The list of what changed in each version, newest first. |
+| **Version** | A number that goes up each time a skill changes, so you can see what changed. |
 | **Draft** | Something written for you to check. Skills here never send it themselves. |
 
 ## Questions
@@ -33,8 +32,8 @@ Never. Connectors are switched on in your AI's own settings, not in these files.
 Yes. Skills ask you to paste what they need.
 
 **How do I change a skill?**
-Open the file and edit it, or say "change my meeting-prep skill to…". Bump the version and add a
-changelog line (your AI will do this for you).
+Just tell your AI: "change my meeting-prep skill to…". It updates the skill, notes what changed and
+shows you before saving.
 
 **How do I undo something?**
 Ask "what did you change?" and "put it back". If your skills are in a git folder, every old version
@@ -43,9 +42,13 @@ is kept.
 **How do I make a new skill?**
 Say "make me a skill". It asks five questions and writes it.
 
-**How do I know a skill works?**
-Each skill comes with tests (its `evals` file): things you might say that should start it, and
-a few that shouldn't. See [Testing a skill](GUIDE.md#testing-a-skill).
+**A skill didn't start when I asked.**
+Say "also use my meeting-prep skill when I say …" with the words you used. Every skill comes with
+tests of the phrases that should start it, and your AI adds yours.
+
+**How do I get better results?**
+Give it the context, say what good looks like, and ask it to check its work. See
+[Tell your AI what to do](GUIDE.md#6-tell-your-ai-what-to-do).
 
 **How do I use my skills in a different AI?**
 Say "export my skills", or run `./scripts/export.sh`.
