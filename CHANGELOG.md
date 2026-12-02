@@ -3,6 +3,9 @@
 The kit's version lives in `VERSION` and `.claude-plugin/plugin.json`. Each skill also has its own
 version and `CHANGELOG.md`. Bump the kit at least as much as the biggest skill change in a release.
 
+## 1.3.3 — 2026-12-02
+- README: mostly text again, broken up by a few graphics, with a new animated setup-chat demo.
+
 ## 1.3.2 — 2026-12-02
 - README: "What you get" is now graphics instead of tables; animated how-it-works and toolkit.
 

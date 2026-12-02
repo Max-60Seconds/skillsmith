@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="A setup chat: the AI asks which AI you use and what takes too long, shows a plan, and sets up your skills after you say yes">
+<style>
+.m1{animation:m1 13.0s infinite}@keyframes m1{0%,8.5%{opacity:.7;transform:translateY(3px)}11.5%,94%{opacity:1;transform:none}100%{opacity:.7}}
+.m2{animation:m2 13.0s infinite}@keyframes m2{0%,16.9%{opacity:.7;transform:translateY(3px)}19.9%,94%{opacity:1;transform:none}100%{opacity:.7}}
+.m3{animation:m3 13.0s infinite}@keyframes m3{0%,25.4%{opacity:.7;transform:translateY(3px)}28.4%,94%{opacity:1;transform:none}100%{opacity:.7}}
+.m4{animation:m4 13.0s infinite}@keyframes m4{0%,33.8%{opacity:.7;transform:translateY(3px)}36.8%,94%{opacity:1;transform:none}100%{opacity:.7}}
+.m5{animation:m5 13.0s infinite}@keyframes m5{0%,42.3%{opacity:.7;transform:translateY(3px)}45.3%,94%{opacity:1;transform:none}100%{opacity:.7}}
+.m6{animation:m6 13.0s infinite}@keyframes m6{0%,50.8%{opacity:.7;transform:translateY(3px)}53.8%,94%{opacity:1;transform:none}100%{opacity:.7}}
+.m7{animation:m7 13.0s infinite}@keyframes m7{0%,59.2%{opacity:.7;transform:translateY(3px)}62.2%,94%{opacity:1;transform:none}100%{opacity:.7}}
+.m8{animation:m8 13.0s infinite}@keyframes m8{0%,67.7%{opacity:.7;transform:translateY(3px)}70.7%,94%{opacity:1;transform:none}100%{opacity:.7}}
+@media (prefers-reduced-motion:reduce){.m1{animation:none}.m2{animation:none}.m3{animation:none}.m4{animation:none}.m5{animation:none}.m6{animation:none}.m7{animation:none}.m8{animation:none}}</style>
+<rect width="1200" height="620" rx="24" fill="#1B1A2E"/>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><circle cx="40" cy="36" r="6" fill="#FF6B35"/><circle cx="60" cy="36" r="6" fill="#FFC857"/><circle cx="80" cy="36" r="6" fill="#7BD389"/><text x="600" y="42" text-anchor="middle" font-size="16" fill="#8F86A8">Setup, about 5 minutes</text></g>
+<g><rect x="1023" y="76" width="137" height="46" rx="16" fill="#FF6B35"/><text x="1045" y="106" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#1B1A2E" font-weight="600">set me up</text></g>
+<g class="m1"><rect x="40" y="134" width="354" height="46" rx="16" fill="#2F2C48"/><text x="62" y="164" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#FFF8EE" font-weight="400">Hi! Which AI do you mostly use?</text></g>
+<g class="m2"><rect x="1043" y="192" width="117" height="46" rx="16" fill="#FF6B35"/><text x="1065" y="222" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#1B1A2E" font-weight="600">ChatGPT</text></g>
+<g class="m3"><rect x="40" y="250" width="502" height="46" rx="16" fill="#2F2C48"/><text x="62" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#FFF8EE" font-weight="400">What do you do every week that takes too long?</text></g>
+<g class="m4"><rect x="658" y="308" width="502" height="46" rx="16" fill="#FF6B35"/><text x="680" y="338" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#1B1A2E" font-weight="600">Weekly update, meeting prep, chasing suppliers</text></g>
+<g class="m5"><rect x="40" y="366" width="384" height="46" rx="16" fill="#2F2C48"/><text x="62" y="396" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#FFF8EE" font-weight="400">I can see your Gmail and Calendar.</text></g>
+<g class="m6"><rect x="40" y="424" width="631" height="46" rx="16" fill="#2F2C48"/><text x="62" y="454" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#FFF8EE" font-weight="400">Plan: 3 skills, and I always ask before sending. Set it up?</text></g>
+<g class="m7"><rect x="1082" y="482" width="78" height="46" rx="16" fill="#FF6B35"/><text x="1104" y="512" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#1B1A2E" font-weight="600">Yes</text></g>
+<g class="m8"><rect x="40" y="540" width="463" height="46" rx="16" fill="#2F2C48"/><text x="62" y="570" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#FFF8EE" font-weight="400">Done ✓  Try: “prep me for my next meeting”</text></g>
+</svg>

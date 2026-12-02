@@ -27,19 +27,33 @@
 Your AI asks what you do and which tools you use, then sets up your rules and skills. Nothing is saved
 until you say yes.
 
+<p align="center"><img src="assets/setup-chat.svg" alt="A setup chat: the AI asks a few questions, shows a plan and sets up skills after you say yes" width="100%"></p>
+
 ## What you get
 
-<p align="center"><img src="assets/rules.svg" alt="Rules your AI always follows: built-in core habits and your own rules from setup" width="100%"></p>
+**Rules your AI always follows.** Built-in habits: it asks before guessing, states its plan in one
+line, backs facts with a source and keeps answers short. Plus your own rules from setup: your tone,
+and what it must never do without asking, like sending email or spending money.
+
+**Starter skills, picked for your role.** Each is one job in about 25 lines. It asks what it needs,
+does the work, checks it and hands you a draft.
 
 <p align="center"><img src="assets/skills.svg" alt="Eight starter skills: weekly update, meeting prep, inbox triage, candidate screen, client recap, lesson plan, design brief, support reply" width="100%"></p>
 
-<p align="center"><img src="assets/helpers.svg" alt="Helpers: make me a skill, check my skills, update my kit, export my skills" width="100%"></p>
+**Helpers that keep it tidy.** Say *"make me a skill"* and it interviews you about a job you repeat.
+*"Check my skills"* finds anything broken or stale, *"update my kit"* brings in new releases without
+losing your edits, and *"export my skills"* moves them to ChatGPT, Gemini, Cursor, Copilot, Codex or
+Claude.
+
+**Your own toolkit.** Pick a prefix and your skills get their own home and names, like
+`/acme:weekly-update`. They stay together and can be shared with a team.
+[How it works →](docs/your-toolkit.md)
 
 <p align="center"><img src="assets/toolkit.svg" alt="Your own toolkit: your skills show up as /yourname:skill-name" width="100%"></p>
 
-Skills use the tools your AI app is already connected to (Gmail, Calendar, Slack…) and ask you to
-paste things in when it isn't. Every file is plain text with a version number.
-[How your own toolkit works →](docs/your-toolkit.md)
+**Works with what you've connected.** Skills use the tools your AI app already reaches (Gmail,
+Calendar, Slack…) and ask you to paste things in when it can't. Every file is plain text with a
+version number, so you can always see what changed.
 
 ## Want the detail?
 
