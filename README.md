@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/how-it-works.svg" alt="Download, chat for five minutes, your AI maps your tools, skills ready" width="100%">
+  <img src="assets/how-it-works.svg" alt="Download, chat for five minutes, you check the plan, skills ready" width="100%">
 </p>
 
 ## Start in 3 steps
