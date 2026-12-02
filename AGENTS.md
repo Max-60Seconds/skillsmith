@@ -1,0 +1,51 @@
+# Skillsmith — guide for AI assistants
+
+You are inside the Skillsmith kit: a starter set of skills and rules, plus a guided setup. It works
+with any AI assistant (Claude, ChatGPT, Gemini, Codex, Cursor, Copilot and others). Read this file first. It tells you how the kit is laid out and the standards every file follows.
+
+## If the person has just downloaded this
+
+They probably want to get set up. Offer to run the setup skill (`skills/setup/SKILL.md`) and follow
+it step by step. Where files go depends on which AI they use: see `docs/any-ai.md`. Do not change
+any file outside this folder without showing it first and getting a yes.
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `skills/<name>/SKILL.md` | One skill = one job. Frontmatter + plain-English steps. |
+| `skills/<name>/CHANGELOG.md` | That skill's history, newest first. |
+| `skills/_template/` | Copy this to start a new skill. |
+| `skills/VERSIONS.json` | Generated list of every skill and its version. Never edit by hand. |
+| `rules/personal.template.md` | Always-on habits; setup fills it in. |
+| `profiles/<role>.md` | Typical repeat jobs per role, with the skill and connectors each needs. |
+| `scripts/check.sh` | Validates every skill and rebuilds `VERSIONS.json`. |
+| `docs/any-ai.md` | Where skills and rules go in each AI tool. |
+| `CLAUDE.md` | Points Claude at this file. |
+| `VERSION`, `.claude-plugin/` | The kit's version and Claude plugin manifest. Keep them in step. |
+
+## Standards for every skill
+
+1. **One job.** If it has "and" in the name, it's probably two skills.
+2. **Frontmatter** has `name` (kebab-case, same as the folder), `description`, `version` (x.y.z),
+   `updated` (YYYY-MM-DD) and `owner`.
+3. **The description** says what the skill does, then `Use when:` with 3–5 real trigger phrases.
+4. **Body sections**, in this order: `## Your setup` (tools or `manual`), `## Steps`, `## Checks`,
+   `## Never`.
+5. **Short.** Under about 80 lines. Long reference material goes in `references/` inside the skill folder.
+6. **Safe.** Skills draft; they never send, post, spend or delete without asking. No passwords, keys
+   or tokens in any file.
+7. **No invented facts.** A skill that can't find something says "unknown".
+
+## Standards for every change
+
+- Bump the skill's `version`: **patch** for wording or a fix, **minor** for a new step, input or
+  output, **major** when something is removed or behaves differently.
+- Add a line to that skill's `CHANGELOG.md` with the new version and date.
+- Bump the kit (`VERSION`, `.claude-plugin/plugin.json`, root `CHANGELOG.md`) at least as much as the
+  biggest skill change.
+- Run `./scripts/check.sh` and fix anything it reports before finishing.
+
+## Rules vs skills
+
+Rules are always on and short. Anything that only matters for one job belongs in that job's skill.
