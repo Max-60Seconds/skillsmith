@@ -1,5 +1,8 @@
 # Changelog — setup
 
+## 1.2.0 — 2026-12-02
+- Five more roles: recruiter, consultant, teacher, designer, support.
+
 ## 1.1.2 — 2026-12-02
 - Points to `connectors/` cards for missing tools.
 

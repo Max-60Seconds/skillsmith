@@ -1,7 +1,7 @@
 ---
 name: setup
 description: "Guided first-run setup for Skillsmith, for any AI assistant. Interviews the person about their role, weekly work and tools, checks which connectors they have, then writes their personal rules file and switches on the starter skills that fit. Use when: 'set me up', 'run setup', 'configure skillsmith', 'personalise my skills', 're-run setup', 'what skills should I have'."
-version: 1.1.2
+version: 1.2.0
 updated: 2026-12-02
 owner: you
 ---
@@ -37,7 +37,7 @@ edit files in this chat, you'll hand over paste-ready blocks instead.
 Then ask these one at a time. Offer clear options where it fits (a multiple-choice tool if you have one), and always allow "Other".
 
 1. **Role.** "What best describes your work?" Options from `profiles/`: Founder / leader, Sales,
-   Marketing, Developer, Operations. Load the matching `profiles/<role>.md` for the rest of the interview.
+   Marketing, Developer, Operations, Recruiter, Consultant, Teacher, Designer, Support. Load the matching `profiles/<role>.md` for the rest of the interview.
 2. **Repeat jobs.** "What do you do every week that you wish took less time?" Offer the profile's
    suggestions as options. Let them pick several.
 3. **How they like answers.** Short and direct, or detailed with reasoning? British or American spelling?
