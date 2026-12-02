@@ -80,30 +80,36 @@ Run it again any time; it only asks what has changed.
 ```
 skillsmith/
 ├── README.md             ← the short version
+├── START-HERE.md         ← step-by-step setup script for any AI
 ├── AGENTS.md             ← layout and standards, for any AI working here
 ├── CLAUDE.md             ← points Claude at AGENTS.md
 ├── docs/
 │   ├── GUIDE.md          ← this file
-│   └── any-ai.md         ← where files go in each AI tool
-├── skills/
-│   ├── setup/            ← the guided interview
-│   ├── new-skill/        ← turns a repeat job into a new skill
-│   ├── weekly-update/    ← starter skill
-│   ├── meeting-prep/     ← starter skill
-│   ├── inbox-triage/     ← starter skill
-│   ├── _template/        ← copy this to write your own
-│   └── VERSIONS.json     ← every skill and its version (generated)
+│   ├── any-ai.md         ← where files go in each AI tool
+│   ├── skill-checklist.md← 10 checks every skill passes
+│   └── faq.md            ← glossary and FAQ
+├── skills/               ← helper skills + starter skills (below)
 ├── rules/                ← core habits + your personal rules
-├── profiles/             ← jobs and tools per role
-├── scripts/check.sh      ← validates skills, rebuilds VERSIONS.json
+├── profiles/             ← jobs and tools for 10 roles
+├── connectors/           ← how to connect each tool, and the fallback
+├── examples/             ← a finished setup, and a good vs bad skill
+├── scripts/              ← check.sh (validate) and export.sh (convert)
 └── assets/               ← artwork
 ```
+
+**Helper skills:** `setup`, `new-skill`, `health-check` ("check my skills"), `update-kit`
+("update my kit"), `export` ("export my skills").
 
 | Starter skill | What it does | Best with |
 |---|---|---|
 | **weekly-update** | Writes your end-of-week update from real meetings and email | Calendar, Gmail |
 | **meeting-prep** | One-screen brief: who's coming, what's open, what to get out of it | Calendar, Gmail, Drive |
 | **inbox-triage** | Sorts unread mail and drafts the quick replies | Gmail |
+| **candidate-screen** | Yes, maybe or no on a CV, with reasons quoted from it | Gmail, Drive |
+| **client-recap** | Decisions, actions and owners from a client call | Calendar, Gmail, Drive |
+| **lesson-plan** | Aims, timings, activities and a check for understanding | Drive |
+| **design-brief** | A one-page brief from a messy request | Slack, Notion, Drive |
+| **support-reply** | A clear, kind, correct reply from your help docs | Gmail, Slack |
 
 No connectors? Every skill still works; it asks you to paste things in.
 

@@ -30,15 +30,18 @@ until you say yes.
 ## What you get
 
 - **Rules:** your always-on habits, like "short answers" and "ask before sending email".
-- **Skills:** step-by-step guides for one job each. You get three to start: *weekly update*,
-  *meeting prep* and *inbox triage*.
+- **Skills:** step-by-step guides for one job each. Eight to start, picked for your role: weekly
+  update, meeting prep, inbox triage, candidate screen, client recap, lesson plan, design brief and
+  support reply.
 - **Make your own:** say "make me a skill" and it interviews you.
+- **Keep them healthy:** "check my skills", "update my kit" and "export my skills" (to another AI).
 
 Every file is plain text with a version number, so you can see what changed and when.
 
 ## Want the detail?
 
 📖 **[The full guide](docs/GUIDE.md)**: anatomy of a skill, versions, every install option, contributing.<br>
-🧭 **[Using it with your AI](docs/any-ai.md)**: where files go in each tool.
+🧭 **[Using it with your AI](docs/any-ai.md)**: where files go in each tool.<br>
+❓ **[Glossary and FAQ](docs/faq.md)**: plain answers for beginners.
 
 <sub>MIT licensed · Built for people new to AI, and the AIs helping them.</sub>

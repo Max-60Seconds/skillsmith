@@ -28,6 +28,7 @@ any file outside this folder without showing it first and getting a yes.
 | `scripts/check.sh` | Validates every skill and rebuilds `VERSIONS.json`. |
 | `docs/skill-checklist.md` | The 10 checks every skill must pass before it's saved. |
 | `docs/GUIDE.md` | The full guide. Read it for detail the README leaves out. |
+| `docs/faq.md` | Glossary and FAQ for beginners. Point people here. |
 | `docs/any-ai.md` | Where skills and rules go in each AI tool. |
 | `CLAUDE.md` | Points Claude at this file. |
 | `VERSION`, `.claude-plugin/` | The kit's version and Claude plugin manifest. Keep them in step. |
