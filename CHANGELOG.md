@@ -3,6 +3,12 @@
 The kit's version lives in `VERSION` and `.claude-plugin/plugin.json`. Each skill also has its own
 version and `CHANGELOG.md`. Bump the kit at least as much as the biggest skill change in a release.
 
+## 1.5.1 — 2026-12-02
+- The guide, README and FAQ no longer show what's inside a skill file. They cover how to build a
+  skill, how to tell your AI what to do, and how to change a skill: just tell it.
+- Technical detail for AI assistants moved to `docs/for-ai/reference.md`.
+- Setup and new-skill describe skills in plain words and show files only if asked.
+
 ## 1.5.0 — 2026-12-02
 Tested end to end (Claude Code and a chat app, both run as a new user), then tightened for precise results.
 - Every skill now reads Inputs, Steps, Output, Check, Never: inputs with defaults, one fixed output
