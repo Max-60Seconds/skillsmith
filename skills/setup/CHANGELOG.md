@@ -1,5 +1,8 @@
 # Changelog — setup
 
+## 1.3.1 — 2026-12-02
+- Connecting tools is left to the AI app's own settings; removed the connector cards.
+
 ## 1.3.0 — 2026-12-02
 - Offers a personal toolkit so skills show up as `prefix:skill-name`.
 

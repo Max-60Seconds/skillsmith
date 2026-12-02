@@ -3,6 +3,10 @@
 The kit's version lives in `VERSION` and `.claude-plugin/plugin.json`. Each skill also has its own
 version and `CHANGELOG.md`. Bump the kit at least as much as the biggest skill change in a release.
 
+## 1.3.1 — 2026-12-02
+- Removed `connectors/`: AI apps already guide people through connecting tools. Skills still fall
+  back to asking for a paste.
+
 ## 1.3.0 — 2026-12-02
 - Your own toolkit: `scripts/new-toolkit.sh <prefix>` creates a versioned toolkit so skills show
   up as `prefix:skill-name`; setup offers it; `docs/your-toolkit.md` explains it.

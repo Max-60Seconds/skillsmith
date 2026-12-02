@@ -72,11 +72,10 @@ Pick a short prefix and your skills get their own home and their own names, such
 `/acme:weekly-update` and `/acme:supplier-chase`. They stay together, don't clash with anyone else's,
 and a whole team can share them. [How it works →](docs/your-toolkit.md)
 
-### 🔌 Works with the tools you already use
+### 🔌 Uses the tools you've already connected
 
-Gmail, Calendar, Drive, Slack, Notion, HubSpot and GitHub each have a card showing what connecting
-them unlocks and how to do it. Nothing connected? Every skill still works: it asks you to paste
-things in. [See the cards →](connectors)
+If your AI app is connected to Gmail, Calendar, Drive, Slack or your CRM, skills use them. If not,
+they still work: they ask you to paste things in.
 
 ### 📦 Versioned, like software
 

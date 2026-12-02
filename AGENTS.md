@@ -22,7 +22,6 @@ any file outside this folder without showing it first and getting a yes.
 | `rules/personal.template.md` | The person's own always-on rules; setup fills it in. |
 | `examples/good-vs-bad.md` | A weak skill next to a strong one, and why. Read before writing a skill. |
 | `examples/finished-setup/` | What a completed setup looks like. Copy its pattern. |
-| `connectors/<tool>.md` | What each tool unlocks, how to connect it in each AI, and the fallback. |
 | `profiles/<role>.md` | Typical repeat jobs per role, with the skill and connectors each needs. |
 | `scripts/new-toolkit.sh` | Creates a person's own versioned toolkit, so skills show as `prefix:skill-name`. |
 | `docs/your-toolkit.md` | How the `prefix:skill-name` toolkit works. |

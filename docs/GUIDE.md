@@ -91,7 +91,6 @@ skillsmith/
 ├── skills/               ← helper skills + starter skills (below)
 ├── rules/                ← core habits + your personal rules
 ├── profiles/             ← jobs and tools for 10 roles
-├── connectors/           ← how to connect each tool, and the fallback
 ├── examples/             ← a finished setup, and a good vs bad skill
 ├── scripts/              ← check.sh (validate) and export.sh (convert)
 └── assets/               ← artwork
